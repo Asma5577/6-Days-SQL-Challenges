@@ -1,0 +1,1201 @@
+customer_id,first_name,last_name,email,city,country,signup_date,customer_segment,marketing_opt_in
+C00001,Mateo,Ferreira,customer00001@example.com,Rome,Italy,2026-05-03,Loyal,True
+C00002,Riley,Khan,customer00002@example.com,Braga,Portugal,2026-02-17,Loyal,True
+C00003,Alex,Costa,customer00003@example.com,Rotterdam,Netherlands,2023-08-15,VIP,True
+C00004,Casey,Smith,customer00004@example.com,Madrid,Spain,2024-10-31,Regular,True
+C00005,Liam,Patel,customer00005@example.com,Florence,Italy,2022-01-18,Regular,False
+C00006,Cameron,Santos,customer00006@example.com,Amsterdam,Netherlands,2024-10-20,New,True
+C00007,Riley,Ferreira,customer00007@example.com,Paris,France,2022-04-26,New,True
+C00008,Mia,Chen,customer00008@example.com,Edinburgh,United Kingdom,2022-12-01,VIP,True
+C00009,Sam,Martin,customer00009@example.com,Rome,Italy,2025-07-31,Loyal,True
+C00010,Morgan,Miller,customer00010@example.com,Naples,Italy,2022-08-11,Loyal,False
+C00011,Avery,Murphy,customer00011@example.com,Lisbon,Portugal,2022-03-21,New,False
+C00012,Cameron,Martin,customer00012@example.com,Munich,Germany,2023-08-01,Loyal,True
+C00013,Emma,Johnson,customer00013@example.com,London,United Kingdom,2022-12-03,VIP,False
+C00014,Riley,Brown,customer00014@example.com,Naples,Italy,2022-06-18,Regular,False
+C00015,Mateo,Wilson,customer00015@example.com,Toronto,Canada,2023-08-08,VIP,True
+C00016,Liam,Smith,customer00016@example.com,Coimbra,Portugal,2023-04-18,New,True
+C00017,Isla,Chen,customer00017@example.com,Eindhoven,Netherlands,2024-03-25,VIP,True
+C00018,Morgan,Murphy,customer00018@example.com,London,United Kingdom,2024-06-06,Loyal,True
+C00019,Leo,Patel,customer00019@example.com,Marseille,France,2022-08-06,New,True
+C00020,Morgan,Lee,customer00020@example.com,Naples,Italy,2022-03-18,VIP,False
+C00021,Taylor,Murphy,customer00021@example.com,Montreal,Canada,2023-02-21,Loyal,True
+C00022,Emma,Costa,customer00022@example.com,Berlin,Germany,2025-01-14,New,True
+C00023,Sofia,Martin,customer00023@example.com,Montreal,Canada,2023-02-02,Loyal,True
+C00024,Avery,Johnson,customer00024@example.com,Lyon,France,2023-03-06,Loyal,False
+C00025,Riley,Ferreira,customer00025@example.com,Munich,Germany,2023-05-28,New,False
+C00026,Lucas,Patel,customer00026@example.com,Nice,France,2026-01-30,Loyal,False
+C00027,Casey,Patel,customer00027@example.com,Amsterdam,Netherlands,2024-11-09,VIP,False
+C00028,Cameron,Khan,customer00028@example.com,New York,United States,2026-07-29,Loyal,True
+C00029,Taylor,Miller,customer00029@example.com,Calgary,Canada,2023-11-29,VIP,True
+C00030,Jordan,Wilson,customer00030@example.com,Braga,Portugal,2022-08-23,New,True
+C00031,Leo,Ferreira,customer00031@example.com,Seville,Spain,2023-12-24,VIP,False
+C00032,Jordan,Patel,customer00032@example.com,Vancouver,Canada,2022-06-14,Loyal,True
+C00033,Sofia,Brown,customer00033@example.com,New York,United States,2023-11-16,VIP,True
+C00034,Emma,Garcia,customer00034@example.com,Barcelona,Spain,2024-07-11,New,True
+C00035,Mia,Patel,customer00035@example.com,Munich,Germany,2024-02-12,Loyal,False
+C00036,Cameron,Murphy,customer00036@example.com,Eindhoven,Netherlands,2022-09-30,Loyal,True
+C00037,Emma,Garcia,customer00037@example.com,Braga,Portugal,2024-06-09,New,True
+C00038,Noah,Miller,customer00038@example.com,Montreal,Canada,2025-06-03,Regular,True
+C00039,Taylor,Taylor,customer00039@example.com,Rotterdam,Netherlands,2025-11-20,Loyal,False
+C00040,Noah,Brown,customer00040@example.com,London,United Kingdom,2023-11-20,Loyal,False
+C00041,Noah,Santos,customer00041@example.com,Vancouver,Canada,2022-03-15,New,False
+C00042,Sofia,Wilson,customer00042@example.com,Rome,Italy,2022-12-18,Loyal,True
+C00043,Riley,Martin,customer00043@example.com,Bristol,United Kingdom,2023-01-31,VIP,True
+C00044,Avery,Brown,customer00044@example.com,Munich,Germany,2026-03-04,New,True
+C00045,Morgan,Andersson,customer00045@example.com,London,United Kingdom,2022-10-30,Loyal,True
+C00046,Leo,Murphy,customer00046@example.com,Lyon,France,2025-12-10,Regular,True
+C00047,Leo,Costa,customer00047@example.com,Nice,France,2022-04-15,New,True
+C00048,Olivia,Lee,customer00048@example.com,Naples,Italy,2024-02-04,Loyal,False
+C00049,Avery,Davis,customer00049@example.com,Chicago,United States,2022-08-16,Loyal,False
+C00050,Jamie,Wilson,customer00050@example.com,Seattle,United States,2025-12-18,VIP,True
+C00051,Noah,Andersson,customer00051@example.com,Edinburgh,United Kingdom,2024-06-28,Regular,True
+C00052,Leo,Brown,customer00052@example.com,Hamburg,Germany,2024-06-21,New,True
+C00053,Olivia,Davis,customer00053@example.com,New York,United States,2023-05-19,New,False
+C00054,Taylor,Costa,customer00054@example.com,Bristol,United Kingdom,2022-10-02,VIP,False
+C00055,Casey,Chen,customer00055@example.com,Toronto,Canada,2022-01-06,Regular,True
+C00056,Olivia,Smith,customer00056@example.com,Seattle,United States,2025-08-14,New,True
+C00057,Sofia,Wilson,customer00057@example.com,Milan,Italy,2024-02-07,VIP,True
+C00058,Olivia,Lee,customer00058@example.com,Madrid,Spain,2024-06-19,Loyal,True
+C00059,Emma,Brown,customer00059@example.com,Barcelona,Spain,2023-09-07,New,True
+C00060,Lucas,Brown,customer00060@example.com,Edinburgh,United Kingdom,2022-08-12,VIP,False
+C00061,Taylor,Smith,customer00061@example.com,Braga,Portugal,2022-06-02,Regular,False
+C00062,Mateo,Ferreira,customer00062@example.com,Nice,France,2024-03-30,New,True
+C00063,Avery,Miller,customer00063@example.com,London,United Kingdom,2023-09-26,New,True
+C00064,Liam,Ferreira,customer00064@example.com,Cologne,Germany,2024-07-31,New,True
+C00065,Lucas,Ferreira,customer00065@example.com,Madrid,Spain,2026-01-26,Regular,True
+C00066,Cameron,Chen,customer00066@example.com,Paris,France,2022-02-21,Loyal,False
+C00067,Isla,Chen,customer00067@example.com,Munich,Germany,2022-01-03,New,True
+C00068,Olivia,Garcia,customer00068@example.com,Toronto,Canada,2023-07-01,VIP,True
+C00069,Jordan,Murphy,customer00069@example.com,Austin,United States,2026-07-09,Loyal,True
+C00070,Olivia,Garcia,customer00070@example.com,Braga,Portugal,2023-11-12,Regular,True
+C00071,Isla,Santos,customer00071@example.com,Barcelona,Spain,2025-11-28,New,False
+C00072,Mateo,Santos,customer00072@example.com,Rotterdam,Netherlands,2026-08-08,VIP,False
+C00073,Riley,Brown,customer00073@example.com,New York,United States,2023-09-23,VIP,True
+C00074,Cameron,Martin,customer00074@example.com,Lisbon,Portugal,2024-03-07,Regular,False
+C00075,Emma,Miller,customer00075@example.com,Coimbra,Portugal,2025-03-05,VIP,True
+C00076,Jordan,Martin,customer00076@example.com,Bristol,United Kingdom,2023-08-04,Loyal,True
+C00077,Emma,Khan,customer00077@example.com,Lisbon,Portugal,2022-04-08,Loyal,False
+C00078,Noah,Patel,customer00078@example.com,Naples,Italy,2025-09-12,Loyal,False
+C00079,Lucas,Rossi,customer00079@example.com,Marseille,France,2024-12-19,Loyal,True
+C00080,Liam,Garcia,customer00080@example.com,Seville,Spain,2025-09-11,Regular,False
+C00081,Cameron,Santos,customer00081@example.com,Toronto,Canada,2024-06-21,New,False
+C00082,Cameron,Miller,customer00082@example.com,Eindhoven,Netherlands,2024-01-15,VIP,True
+C00083,Mia,Wilson,customer00083@example.com,Nice,France,2024-07-28,New,True
+C00084,Leo,Chen,customer00084@example.com,Utrecht,Netherlands,2026-08-16,New,True
+C00085,Noah,Wilson,customer00085@example.com,Barcelona,Spain,2023-11-07,New,True
+C00086,Leo,Patel,customer00086@example.com,Paris,France,2024-02-19,Regular,True
+C00087,Avery,Wilson,customer00087@example.com,Valencia,Spain,2025-08-31,VIP,True
+C00088,Leo,Brown,customer00088@example.com,Coimbra,Portugal,2024-12-10,Loyal,False
+C00089,Mia,Garcia,customer00089@example.com,Rotterdam,Netherlands,2025-01-06,Loyal,False
+C00090,Emma,Khan,customer00090@example.com,Milan,Italy,2023-06-27,New,True
+C00091,Riley,Rossi,customer00091@example.com,Coimbra,Portugal,2023-05-30,New,True
+C00092,Sam,Patel,customer00092@example.com,Manchester,United Kingdom,2025-01-26,Loyal,True
+C00093,Jamie,Johnson,customer00093@example.com,Chicago,United States,2024-11-09,New,True
+C00094,Riley,Patel,customer00094@example.com,New York,United States,2026-06-04,Loyal,True
+C00095,Taylor,Davis,customer00095@example.com,Utrecht,Netherlands,2022-06-04,Loyal,False
+C00096,Riley,Wilson,customer00096@example.com,Lyon,France,2025-02-26,New,True
+C00097,Casey,Lee,customer00097@example.com,Cologne,Germany,2026-08-07,New,False
+C00098,Mateo,Taylor,customer00098@example.com,Utrecht,Netherlands,2024-02-04,VIP,False
+C00099,Casey,Ferreira,customer00099@example.com,Toronto,Canada,2023-04-18,New,True
+C00100,Noah,Rossi,customer00100@example.com,Edinburgh,United Kingdom,2026-08-14,VIP,False
+C00101,Casey,Santos,customer00101@example.com,Madrid,Spain,2022-10-20,VIP,False
+C00102,Sofia,Wilson,customer00102@example.com,Chicago,United States,2023-05-30,Regular,True
+C00103,Liam,Andersson,customer00103@example.com,Paris,France,2025-06-03,New,True
+C00104,Casey,Miller,customer00104@example.com,Vancouver,Canada,2025-06-09,Regular,True
+C00105,Avery,Wilson,customer00105@example.com,Utrecht,Netherlands,2022-09-12,New,True
+C00106,Jamie,Davis,customer00106@example.com,Bristol,United Kingdom,2025-05-08,Regular,False
+C00107,Leo,Davis,customer00107@example.com,London,United Kingdom,2023-07-16,Regular,False
+C00108,Riley,Ferreira,customer00108@example.com,Marseille,France,2023-12-14,New,True
+C00109,Taylor,Silva,customer00109@example.com,Braga,Portugal,2025-03-30,Regular,True
+C00110,Leo,Smith,customer00110@example.com,Naples,Italy,2023-11-25,Loyal,True
+C00111,Lucas,Lee,customer00111@example.com,Edinburgh,United Kingdom,2025-11-07,Loyal,False
+C00112,Taylor,Silva,customer00112@example.com,Chicago,United States,2022-06-05,VIP,False
+C00113,Lucas,Patel,customer00113@example.com,Milan,Italy,2025-05-31,Loyal,True
+C00114,Emma,Santos,customer00114@example.com,Marseille,France,2025-01-31,VIP,True
+C00115,Olivia,Andersson,customer00115@example.com,Paris,France,2025-09-30,Loyal,False
+C00116,Mia,Johnson,customer00116@example.com,Hamburg,Germany,2022-12-03,VIP,False
+C00117,Casey,Johnson,customer00117@example.com,Berlin,Germany,2025-07-01,Loyal,False
+C00118,Leo,Chen,customer00118@example.com,Milan,Italy,2023-02-24,Regular,True
+C00119,Isla,Santos,customer00119@example.com,Rotterdam,Netherlands,2026-01-20,Regular,True
+C00120,Sofia,Patel,customer00120@example.com,Seattle,United States,2023-04-13,Loyal,True
+C00121,Alex,Garcia,customer00121@example.com,Seattle,United States,2023-04-23,VIP,False
+C00122,Jamie,Taylor,customer00122@example.com,Hamburg,Germany,2025-02-21,New,True
+C00123,Cameron,Rossi,customer00123@example.com,Coimbra,Portugal,2026-06-21,Loyal,False
+C00124,Alex,Johnson,customer00124@example.com,Calgary,Canada,2024-07-10,Regular,False
+C00125,Olivia,Murphy,customer00125@example.com,Bristol,United Kingdom,2024-09-17,New,True
+C00126,Jordan,Taylor,customer00126@example.com,Milan,Italy,2024-11-03,Loyal,False
+C00127,Cameron,Garcia,customer00127@example.com,Calgary,Canada,2022-04-20,VIP,False
+C00128,Sam,Ferreira,customer00128@example.com,Toronto,Canada,2023-06-29,Regular,True
+C00129,Noah,Wilson,customer00129@example.com,Valencia,Spain,2024-01-19,Loyal,True
+C00130,Jamie,Ferreira,customer00130@example.com,Nice,France,2025-03-11,New,True
+C00131,Jordan,Brown,customer00131@example.com,Braga,Portugal,2025-04-06,VIP,True
+C00132,Mia,Brown,customer00132@example.com,Vancouver,Canada,2026-01-27,Loyal,True
+C00133,Riley,Murphy,customer00133@example.com,Utrecht,Netherlands,2022-10-27,Loyal,False
+C00134,Sofia,Davis,customer00134@example.com,Calgary,Canada,2026-05-11,Loyal,True
+C00135,Alex,Wilson,customer00135@example.com,Austin,United States,2025-12-27,New,True
+C00136,Isla,Miller,customer00136@example.com,Rome,Italy,2024-07-14,VIP,False
+C00137,Isla,Taylor,customer00137@example.com,Manchester,United Kingdom,2025-10-14,New,True
+C00138,Riley,Andersson,customer00138@example.com,Seattle,United States,2023-07-22,Regular,False
+C00139,Jordan,Taylor,customer00139@example.com,Berlin,Germany,2026-06-11,Regular,False
+C00140,Mia,Santos,customer00140@example.com,Coimbra,Portugal,2026-04-20,Regular,False
+C00141,Jamie,Chen,customer00141@example.com,Naples,Italy,2022-02-05,New,False
+C00142,Sofia,Martin,customer00142@example.com,Marseille,France,2025-06-20,VIP,False
+C00143,Noah,Santos,customer00143@example.com,Vancouver,Canada,2022-06-28,VIP,True
+C00144,Emma,Davis,customer00144@example.com,Montreal,Canada,2024-03-28,Loyal,True
+C00145,Jamie,Lee,customer00145@example.com,Austin,United States,2024-10-27,Loyal,True
+C00146,Cameron,Miller,customer00146@example.com,Munich,Germany,2025-01-01,VIP,True
+C00147,Lucas,Wilson,customer00147@example.com,Utrecht,Netherlands,2024-02-25,Loyal,True
+C00148,Isla,Davis,customer00148@example.com,Seville,Spain,2024-09-23,VIP,True
+C00149,Casey,Miller,customer00149@example.com,Amsterdam,Netherlands,2025-01-22,Loyal,False
+C00150,Olivia,Patel,customer00150@example.com,Valencia,Spain,2025-10-19,VIP,True
+C00151,Jamie,Davis,customer00151@example.com,Hamburg,Germany,2023-09-15,Loyal,True
+C00152,Morgan,Ferreira,customer00152@example.com,Lyon,France,2022-01-13,Regular,False
+C00153,Sofia,Lee,customer00153@example.com,Porto,Portugal,2022-08-17,New,True
+C00154,Liam,Santos,customer00154@example.com,Seville,Spain,2025-11-27,New,False
+C00155,Alex,Davis,customer00155@example.com,Lyon,France,2024-10-25,VIP,True
+C00156,Lucas,Martin,customer00156@example.com,Austin,United States,2022-07-16,Loyal,False
+C00157,Jordan,Garcia,customer00157@example.com,Manchester,United Kingdom,2023-05-03,New,True
+C00158,Liam,Costa,customer00158@example.com,Paris,France,2022-11-24,VIP,True
+C00159,Riley,Miller,customer00159@example.com,New York,United States,2023-11-13,New,False
+C00160,Isla,Ferreira,customer00160@example.com,London,United Kingdom,2024-11-19,Loyal,False
+C00161,Mia,Davis,customer00161@example.com,Edinburgh,United Kingdom,2024-12-11,Regular,True
+C00162,Mia,Khan,customer00162@example.com,Vancouver,Canada,2022-04-29,New,False
+C00163,Riley,Patel,customer00163@example.com,Utrecht,Netherlands,2023-03-01,Regular,False
+C00164,Emma,Miller,customer00164@example.com,Porto,Portugal,2023-04-06,Regular,False
+C00165,Liam,Andersson,customer00165@example.com,Florence,Italy,2024-02-09,New,False
+C00166,Morgan,Costa,customer00166@example.com,Milan,Italy,2022-07-10,VIP,True
+C00167,Avery,Smith,customer00167@example.com,Utrecht,Netherlands,2022-09-22,VIP,True
+C00168,Mia,Khan,customer00168@example.com,Hamburg,Germany,2023-12-21,Loyal,True
+C00169,Sam,Wilson,customer00169@example.com,Porto,Portugal,2023-05-17,New,False
+C00170,Mia,Miller,customer00170@example.com,Barcelona,Spain,2025-03-12,VIP,False
+C00171,Cameron,Johnson,customer00171@example.com,Montreal,Canada,2022-02-10,Loyal,True
+C00172,Avery,Brown,customer00172@example.com,Cologne,Germany,2026-08-27,Regular,True
+C00173,Leo,Wilson,customer00173@example.com,Seattle,United States,2025-03-07,VIP,False
+C00174,Jamie,Lee,customer00174@example.com,Toronto,Canada,2025-05-22,VIP,True
+C00175,Olivia,Garcia,customer00175@example.com,Toronto,Canada,2023-05-20,New,True
+C00176,Sofia,Martin,customer00176@example.com,Vancouver,Canada,2024-02-24,Regular,True
+C00177,Sofia,Patel,customer00177@example.com,Amsterdam,Netherlands,2023-09-19,Regular,True
+C00178,Taylor,Andersson,customer00178@example.com,Seattle,United States,2025-02-16,New,False
+C00179,Casey,Andersson,customer00179@example.com,Seattle,United States,2025-03-04,VIP,False
+C00180,Mateo,Patel,customer00180@example.com,Braga,Portugal,2025-11-15,New,True
+C00181,Sam,Smith,customer00181@example.com,Milan,Italy,2023-11-02,New,False
+C00182,Liam,Wilson,customer00182@example.com,Lisbon,Portugal,2023-07-01,New,False
+C00183,Lucas,Silva,customer00183@example.com,Valencia,Spain,2022-10-12,VIP,False
+C00184,Casey,Chen,customer00184@example.com,Marseille,France,2024-04-15,VIP,True
+C00185,Noah,Murphy,customer00185@example.com,New York,United States,2024-08-26,Regular,True
+C00186,Morgan,Costa,customer00186@example.com,Eindhoven,Netherlands,2026-02-03,Regular,True
+C00187,Alex,Smith,customer00187@example.com,Hamburg,Germany,2023-06-08,VIP,True
+C00188,Liam,Davis,customer00188@example.com,Calgary,Canada,2024-06-26,Regular,True
+C00189,Mia,Wilson,customer00189@example.com,Munich,Germany,2023-01-21,Loyal,True
+C00190,Morgan,Silva,customer00190@example.com,Cologne,Germany,2022-01-01,New,False
+C00191,Jamie,Garcia,customer00191@example.com,Berlin,Germany,2022-06-18,New,False
+C00192,Leo,Silva,customer00192@example.com,Chicago,United States,2022-03-01,New,False
+C00193,Mia,Lee,customer00193@example.com,Milan,Italy,2023-08-05,New,True
+C00194,Sofia,Miller,customer00194@example.com,Lyon,France,2022-10-13,Loyal,False
+C00195,Avery,Miller,customer00195@example.com,Rotterdam,Netherlands,2023-04-02,Regular,True
+C00196,Cameron,Khan,customer00196@example.com,Rome,Italy,2025-10-31,Regular,False
+C00197,Mateo,Rossi,customer00197@example.com,Rome,Italy,2022-03-15,Loyal,True
+C00198,Sofia,Santos,customer00198@example.com,Naples,Italy,2022-06-07,VIP,False
+C00199,Cameron,Murphy,customer00199@example.com,Lyon,France,2024-09-25,VIP,False
+C00200,Avery,Miller,customer00200@example.com,Munich,Germany,2023-03-14,VIP,True
+C00201,Mateo,Chen,customer00201@example.com,Coimbra,Portugal,2024-07-04,Regular,True
+C00202,Avery,Khan,customer00202@example.com,Milan,Italy,2025-06-29,Loyal,True
+C00203,Mia,Wilson,customer00203@example.com,Madrid,Spain,2023-12-01,Regular,True
+C00204,Sam,Murphy,customer00204@example.com,Lisbon,Portugal,2023-01-08,New,False
+C00205,Isla,Davis,customer00205@example.com,Munich,Germany,2026-06-24,VIP,True
+C00206,Emma,Miller,customer00206@example.com,Berlin,Germany,2022-07-22,Regular,True
+C00207,Morgan,Rossi,customer00207@example.com,Munich,Germany,2022-10-03,Regular,False
+C00208,Avery,Davis,customer00208@example.com,Florence,Italy,2022-10-26,Loyal,True
+C00209,Mia,Davis,customer00209@example.com,Florence,Italy,2025-04-03,Loyal,True
+C00210,Olivia,Andersson,customer00210@example.com,Edinburgh,United Kingdom,2026-08-11,VIP,False
+C00211,Lucas,Santos,customer00211@example.com,Barcelona,Spain,2022-11-02,Loyal,True
+C00212,Liam,Silva,customer00212@example.com,Rotterdam,Netherlands,2024-02-02,Regular,False
+C00213,Sam,Davis,customer00213@example.com,Coimbra,Portugal,2026-06-09,Loyal,False
+C00214,Jamie,Santos,customer00214@example.com,Lyon,France,2026-07-17,VIP,True
+C00215,Lucas,Davis,customer00215@example.com,Hamburg,Germany,2024-11-15,Loyal,False
+C00216,Lucas,Patel,customer00216@example.com,Chicago,United States,2023-01-11,Loyal,True
+C00217,Casey,Davis,customer00217@example.com,Nice,France,2023-03-05,Regular,True
+C00218,Jordan,Andersson,customer00218@example.com,Toronto,Canada,2025-06-03,New,True
+C00219,Alex,Chen,customer00219@example.com,Porto,Portugal,2023-10-15,Regular,False
+C00220,Casey,Smith,customer00220@example.com,Barcelona,Spain,2025-11-09,VIP,True
+C00221,Jordan,Ferreira,customer00221@example.com,Eindhoven,Netherlands,2024-06-20,VIP,True
+C00222,Alex,Davis,customer00222@example.com,Coimbra,Portugal,2022-03-26,New,True
+C00223,Sofia,Khan,customer00223@example.com,Braga,Portugal,2024-11-18,New,True
+C00224,Liam,Costa,customer00224@example.com,Toronto,Canada,2023-03-19,New,False
+C00225,Casey,Lee,customer00225@example.com,Vancouver,Canada,2022-06-26,Loyal,True
+C00226,Sam,Murphy,customer00226@example.com,Amsterdam,Netherlands,2025-11-06,Loyal,True
+C00227,Mia,Taylor,customer00227@example.com,Milan,Italy,2025-07-06,Regular,True
+C00228,Taylor,Silva,customer00228@example.com,London,United Kingdom,2023-04-06,VIP,True
+C00229,Noah,Davis,customer00229@example.com,Naples,Italy,2024-02-05,New,False
+C00230,Riley,Garcia,customer00230@example.com,Coimbra,Portugal,2024-08-16,VIP,True
+C00231,Isla,Johnson,customer00231@example.com,Amsterdam,Netherlands,2023-09-08,Regular,True
+C00232,Isla,Rossi,customer00232@example.com,Hamburg,Germany,2022-01-02,New,False
+C00233,Sam,Davis,customer00233@example.com,Madrid,Spain,2025-08-08,Regular,True
+C00234,Alex,Martin,customer00234@example.com,Rotterdam,Netherlands,2025-01-03,VIP,False
+C00235,Cameron,Costa,customer00235@example.com,Barcelona,Spain,2022-06-11,VIP,True
+C00236,Emma,Murphy,customer00236@example.com,Vancouver,Canada,2024-03-09,New,False
+C00237,Olivia,Silva,customer00237@example.com,Toronto,Canada,2024-03-17,VIP,True
+C00238,Taylor,Santos,customer00238@example.com,Cologne,Germany,2022-04-12,Loyal,True
+C00239,Sam,Patel,customer00239@example.com,Coimbra,Portugal,2024-02-28,Regular,False
+C00240,Mateo,Murphy,customer00240@example.com,Eindhoven,Netherlands,2022-11-29,Regular,True
+C00241,Taylor,Ferreira,customer00241@example.com,Florence,Italy,2026-02-25,Regular,True
+C00242,Taylor,Khan,customer00242@example.com,Barcelona,Spain,2022-06-18,VIP,True
+C00243,Noah,Santos,customer00243@example.com,Marseille,France,2024-06-05,New,True
+C00244,Alex,Miller,customer00244@example.com,Seville,Spain,2022-10-27,Loyal,False
+C00245,Morgan,Brown,customer00245@example.com,London,United Kingdom,2022-11-03,Regular,True
+C00246,Mia,Davis,customer00246@example.com,Naples,Italy,2023-06-29,New,True
+C00247,Taylor,Wilson,customer00247@example.com,Lisbon,Portugal,2024-06-11,Loyal,True
+C00248,Alex,Miller,customer00248@example.com,Naples,Italy,2023-08-31,VIP,True
+C00249,Mateo,Lee,customer00249@example.com,Barcelona,Spain,2023-12-13,VIP,False
+C00250,Casey,Khan,customer00250@example.com,Marseille,France,2022-12-16,Loyal,False
+C00251,Casey,Garcia,customer00251@example.com,Chicago,United States,2025-04-04,VIP,True
+C00252,Liam,Miller,customer00252@example.com,Edinburgh,United Kingdom,2022-06-19,New,True
+C00253,Sam,Lee,customer00253@example.com,Eindhoven,Netherlands,2024-02-21,Regular,True
+C00254,Morgan,Brown,customer00254@example.com,Austin,United States,2024-11-19,New,False
+C00255,Emma,Ferreira,customer00255@example.com,Naples,Italy,2026-06-25,Loyal,False
+C00256,Emma,Chen,customer00256@example.com,Chicago,United States,2025-07-06,Loyal,True
+C00257,Leo,Martin,customer00257@example.com,Eindhoven,Netherlands,2022-09-01,Loyal,True
+C00258,Noah,Santos,customer00258@example.com,Marseille,France,2026-08-22,VIP,True
+C00259,Emma,Murphy,customer00259@example.com,Hamburg,Germany,2022-04-16,VIP,False
+C00260,Morgan,Taylor,customer00260@example.com,Rotterdam,Netherlands,2023-07-05,Regular,True
+C00261,Alex,Patel,customer00261@example.com,Vancouver,Canada,2026-04-06,VIP,True
+C00262,Taylor,Chen,customer00262@example.com,Edinburgh,United Kingdom,2025-10-02,Regular,False
+C00263,Avery,Khan,customer00263@example.com,Manchester,United Kingdom,2023-07-09,VIP,True
+C00264,Taylor,Patel,customer00264@example.com,Naples,Italy,2024-04-27,VIP,False
+C00265,Sofia,Chen,customer00265@example.com,Toronto,Canada,2026-06-15,Loyal,True
+C00266,Leo,Garcia,customer00266@example.com,Toronto,Canada,2023-10-10,Regular,True
+C00267,Riley,Ferreira,customer00267@example.com,Amsterdam,Netherlands,2024-03-10,VIP,True
+C00268,Liam,Johnson,customer00268@example.com,Amsterdam,Netherlands,2022-08-06,New,True
+C00269,Avery,Andersson,customer00269@example.com,Manchester,United Kingdom,2026-07-28,VIP,False
+C00270,Noah,Patel,customer00270@example.com,Rotterdam,Netherlands,2022-06-25,Loyal,True
+C00271,Lucas,Johnson,customer00271@example.com,Braga,Portugal,2024-09-08,VIP,True
+C00272,Morgan,Brown,customer00272@example.com,Valencia,Spain,2023-09-02,Loyal,True
+C00273,Mia,Martin,customer00273@example.com,Eindhoven,Netherlands,2025-09-23,Loyal,False
+C00274,Morgan,Patel,customer00274@example.com,Seattle,United States,2024-12-12,Loyal,False
+C00275,Cameron,Silva,customer00275@example.com,Madrid,Spain,2025-05-26,New,True
+C00276,Morgan,Costa,customer00276@example.com,Rotterdam,Netherlands,2023-10-28,Regular,True
+C00277,Riley,Santos,customer00277@example.com,Calgary,Canada,2026-07-06,VIP,True
+C00278,Noah,Costa,customer00278@example.com,Munich,Germany,2024-08-23,VIP,False
+C00279,Alex,Ferreira,customer00279@example.com,Milan,Italy,2023-08-19,VIP,True
+C00280,Noah,Smith,customer00280@example.com,Milan,Italy,2024-07-31,Regular,True
+C00281,Taylor,Taylor,customer00281@example.com,London,United Kingdom,2022-04-30,Regular,True
+C00282,Emma,Martin,customer00282@example.com,Eindhoven,Netherlands,2023-10-06,New,True
+C00283,Lucas,Andersson,customer00283@example.com,Bristol,United Kingdom,2024-05-01,VIP,True
+C00284,Isla,Johnson,customer00284@example.com,Florence,Italy,2025-05-14,Loyal,True
+C00285,Leo,Costa,customer00285@example.com,Austin,United States,2025-08-19,New,False
+C00286,Emma,Johnson,customer00286@example.com,Lyon,France,2024-08-14,Loyal,True
+C00287,Riley,Wilson,customer00287@example.com,Barcelona,Spain,2024-06-13,VIP,False
+C00288,Leo,Brown,customer00288@example.com,Naples,Italy,2025-11-06,VIP,True
+C00289,Lucas,Davis,customer00289@example.com,Lyon,France,2022-06-27,Regular,True
+C00290,Cameron,Brown,customer00290@example.com,Chicago,United States,2025-02-11,Loyal,False
+C00291,Leo,Silva,customer00291@example.com,Austin,United States,2025-12-11,New,False
+C00292,Casey,Martin,customer00292@example.com,Seattle,United States,2023-10-30,VIP,True
+C00293,Lucas,Chen,customer00293@example.com,Naples,Italy,2026-07-23,VIP,True
+C00294,Taylor,Taylor,customer00294@example.com,Paris,France,2022-01-08,Regular,False
+C00295,Jordan,Khan,customer00295@example.com,Manchester,United Kingdom,2026-04-02,Loyal,True
+C00296,Mia,Taylor,customer00296@example.com,Nice,France,2024-08-14,New,False
+C00297,Sam,Davis,customer00297@example.com,Valencia,Spain,2022-09-14,New,True
+C00298,Mateo,Martin,customer00298@example.com,Seattle,United States,2025-12-19,New,True
+C00299,Cameron,Silva,customer00299@example.com,Cologne,Germany,2024-02-08,Loyal,False
+C00300,Taylor,Patel,customer00300@example.com,Amsterdam,Netherlands,2022-01-10,Regular,True
+C00301,Isla,Wilson,customer00301@example.com,Cologne,Germany,2026-02-05,Regular,True
+C00302,Jamie,Martin,customer00302@example.com,Paris,France,2026-02-02,Loyal,True
+C00303,Sam,Ferreira,customer00303@example.com,Vancouver,Canada,2022-04-10,Loyal,True
+C00304,Cameron,Taylor,customer00304@example.com,Bristol,United Kingdom,2023-04-05,New,False
+C00305,Liam,Silva,customer00305@example.com,Marseille,France,2022-09-12,Regular,True
+C00306,Avery,Brown,customer00306@example.com,Marseille,France,2024-04-24,Regular,False
+C00307,Lucas,Brown,customer00307@example.com,Florence,Italy,2022-05-11,VIP,False
+C00308,Mia,Garcia,customer00308@example.com,Rome,Italy,2026-06-27,VIP,True
+C00309,Sam,Wilson,customer00309@example.com,Calgary,Canada,2026-05-02,VIP,False
+C00310,Isla,Smith,customer00310@example.com,Amsterdam,Netherlands,2024-10-07,VIP,True
+C00311,Taylor,Davis,customer00311@example.com,Eindhoven,Netherlands,2022-07-19,Regular,False
+C00312,Jamie,Rossi,customer00312@example.com,Florence,Italy,2022-06-21,Loyal,True
+C00313,Emma,Davis,customer00313@example.com,Manchester,United Kingdom,2023-02-20,VIP,False
+C00314,Jordan,Silva,customer00314@example.com,Amsterdam,Netherlands,2024-08-17,VIP,True
+C00315,Morgan,Costa,customer00315@example.com,Coimbra,Portugal,2026-03-28,VIP,True
+C00316,Liam,Martin,customer00316@example.com,Porto,Portugal,2023-12-24,Loyal,True
+C00317,Sam,Garcia,customer00317@example.com,Marseille,France,2022-08-07,Loyal,False
+C00318,Olivia,Costa,customer00318@example.com,Madrid,Spain,2022-07-21,VIP,False
+C00319,Avery,Chen,customer00319@example.com,London,United Kingdom,2022-04-28,New,True
+C00320,Jamie,Rossi,customer00320@example.com,Lisbon,Portugal,2023-04-29,Regular,False
+C00321,Sofia,Patel,customer00321@example.com,Berlin,Germany,2022-04-23,New,True
+C00322,Morgan,Chen,customer00322@example.com,Rotterdam,Netherlands,2022-02-10,VIP,True
+C00323,Avery,Murphy,customer00323@example.com,Madrid,Spain,2024-01-08,New,True
+C00324,Emma,Wilson,customer00324@example.com,Valencia,Spain,2025-03-19,Regular,False
+C00325,Casey,Brown,customer00325@example.com,Rome,Italy,2022-07-13,New,True
+C00326,Mia,Wilson,customer00326@example.com,Lyon,France,2023-10-03,Regular,True
+C00327,Leo,Patel,customer00327@example.com,Milan,Italy,2024-09-15,New,True
+C00328,Casey,Johnson,customer00328@example.com,Seville,Spain,2024-02-24,Loyal,True
+C00329,Emma,Brown,customer00329@example.com,Milan,Italy,2024-01-31,Loyal,True
+C00330,Avery,Davis,customer00330@example.com,Valencia,Spain,2022-08-26,New,True
+C00331,Jamie,Andersson,customer00331@example.com,Manchester,United Kingdom,2022-11-12,VIP,False
+C00332,Jordan,Lee,customer00332@example.com,Edinburgh,United Kingdom,2022-06-14,VIP,True
+C00333,Avery,Rossi,customer00333@example.com,Madrid,Spain,2023-01-17,New,False
+C00334,Emma,Brown,customer00334@example.com,Eindhoven,Netherlands,2025-10-07,VIP,True
+C00335,Mateo,Costa,customer00335@example.com,Eindhoven,Netherlands,2024-09-17,New,False
+C00336,Isla,Garcia,customer00336@example.com,Lisbon,Portugal,2025-01-12,Loyal,False
+C00337,Jordan,Silva,customer00337@example.com,Cologne,Germany,2023-09-04,Loyal,True
+C00338,Liam,Chen,customer00338@example.com,Calgary,Canada,2023-12-31,New,True
+C00339,Mateo,Ferreira,customer00339@example.com,Vancouver,Canada,2022-12-14,Loyal,False
+C00340,Cameron,Garcia,customer00340@example.com,Barcelona,Spain,2024-06-27,Regular,False
+C00341,Emma,Murphy,customer00341@example.com,Toronto,Canada,2025-01-28,Loyal,False
+C00342,Avery,Silva,customer00342@example.com,Milan,Italy,2022-03-10,New,True
+C00343,Morgan,Patel,customer00343@example.com,Rome,Italy,2024-06-06,Loyal,True
+C00344,Morgan,Smith,customer00344@example.com,Lyon,France,2026-03-16,New,False
+C00345,Lucas,Wilson,customer00345@example.com,Marseille,France,2025-07-19,Regular,True
+C00346,Casey,Khan,customer00346@example.com,Amsterdam,Netherlands,2025-11-24,New,True
+C00347,Liam,Khan,customer00347@example.com,Amsterdam,Netherlands,2022-01-09,Loyal,True
+C00348,Lucas,Patel,customer00348@example.com,Valencia,Spain,2025-11-20,New,True
+C00349,Isla,Costa,customer00349@example.com,Austin,United States,2022-04-28,Regular,True
+C00350,Morgan,Taylor,customer00350@example.com,London,United Kingdom,2026-04-06,Regular,True
+C00351,Alex,Silva,customer00351@example.com,Toronto,Canada,2025-09-09,Regular,True
+C00352,Lucas,Wilson,customer00352@example.com,Coimbra,Portugal,2024-01-27,Regular,False
+C00353,Jordan,Davis,customer00353@example.com,Nice,France,2023-05-06,Regular,True
+C00354,Avery,Chen,customer00354@example.com,Utrecht,Netherlands,2023-06-13,Loyal,True
+C00355,Isla,Wilson,customer00355@example.com,Madrid,Spain,2022-12-03,New,True
+C00356,Avery,Andersson,customer00356@example.com,Paris,France,2026-06-28,VIP,False
+C00357,Mia,Miller,customer00357@example.com,Valencia,Spain,2022-08-05,Loyal,False
+C00358,Mateo,Patel,customer00358@example.com,Madrid,Spain,2025-04-18,Loyal,False
+C00359,Cameron,Taylor,customer00359@example.com,Hamburg,Germany,2024-11-18,Regular,False
+C00360,Olivia,Taylor,customer00360@example.com,Seattle,United States,2025-12-02,Regular,True
+C00361,Avery,Brown,customer00361@example.com,Toronto,Canada,2026-04-18,VIP,True
+C00362,Avery,Davis,customer00362@example.com,Braga,Portugal,2025-09-14,New,True
+C00363,Alex,Murphy,customer00363@example.com,Utrecht,Netherlands,2026-06-30,New,False
+C00364,Sofia,Lee,customer00364@example.com,Cologne,Germany,2026-03-09,VIP,False
+C00365,Casey,Khan,customer00365@example.com,Lisbon,Portugal,2025-07-23,New,True
+C00366,Sofia,Chen,customer00366@example.com,Hamburg,Germany,2024-03-31,VIP,True
+C00367,Isla,Johnson,customer00367@example.com,Barcelona,Spain,2023-04-21,VIP,True
+C00368,Isla,Taylor,customer00368@example.com,Madrid,Spain,2023-09-07,VIP,True
+C00369,Avery,Miller,customer00369@example.com,Marseille,France,2025-05-15,Loyal,False
+C00370,Emma,Santos,customer00370@example.com,Naples,Italy,2022-05-12,Loyal,True
+C00371,Taylor,Martin,customer00371@example.com,Munich,Germany,2022-11-26,New,True
+C00372,Morgan,Costa,customer00372@example.com,Nice,France,2026-05-02,VIP,True
+C00373,Liam,Johnson,customer00373@example.com,Utrecht,Netherlands,2023-06-20,Regular,True
+C00374,Cameron,Patel,customer00374@example.com,Austin,United States,2022-09-25,New,False
+C00375,Riley,Miller,customer00375@example.com,Madrid,Spain,2025-10-23,Regular,True
+C00376,Casey,Garcia,customer00376@example.com,Rotterdam,Netherlands,2023-01-07,Loyal,False
+C00377,Sofia,Silva,customer00377@example.com,Florence,Italy,2026-01-20,Loyal,True
+C00378,Alex,Murphy,customer00378@example.com,Nice,France,2026-07-20,Regular,True
+C00379,Mia,Johnson,customer00379@example.com,Barcelona,Spain,2023-08-28,New,True
+C00380,Jordan,Lee,customer00380@example.com,Porto,Portugal,2022-09-19,Regular,True
+C00381,Olivia,Garcia,customer00381@example.com,Florence,Italy,2022-09-10,New,False
+C00382,Taylor,Martin,customer00382@example.com,Coimbra,Portugal,2024-08-24,Regular,True
+C00383,Emma,Johnson,customer00383@example.com,Madrid,Spain,2025-01-27,VIP,True
+C00384,Riley,Taylor,customer00384@example.com,Coimbra,Portugal,2024-11-30,VIP,False
+C00385,Alex,Murphy,customer00385@example.com,Seattle,United States,2026-01-07,Regular,False
+C00386,Jamie,Costa,customer00386@example.com,Utrecht,Netherlands,2024-11-16,Loyal,False
+C00387,Casey,Silva,customer00387@example.com,Chicago,United States,2022-08-05,Loyal,True
+C00388,Liam,Davis,customer00388@example.com,Seattle,United States,2023-08-15,New,True
+C00389,Sam,Murphy,customer00389@example.com,Barcelona,Spain,2023-11-24,VIP,False
+C00390,Sofia,Lee,customer00390@example.com,Berlin,Germany,2024-01-15,VIP,True
+C00391,Lucas,Davis,customer00391@example.com,Eindhoven,Netherlands,2023-07-08,Loyal,True
+C00392,Emma,Murphy,customer00392@example.com,Montreal,Canada,2025-08-03,Regular,True
+C00393,Emma,Ferreira,customer00393@example.com,Porto,Portugal,2024-11-13,New,False
+C00394,Jordan,Rossi,customer00394@example.com,Bristol,United Kingdom,2023-06-30,Regular,False
+C00395,Morgan,Lee,customer00395@example.com,Lyon,France,2022-10-03,Loyal,True
+C00396,Jordan,Lee,customer00396@example.com,Calgary,Canada,2024-01-10,Loyal,False
+C00397,Riley,Lee,customer00397@example.com,Marseille,France,2026-03-15,Loyal,False
+C00398,Olivia,Taylor,customer00398@example.com,Porto,Portugal,2022-10-15,Regular,True
+C00399,Mateo,Miller,customer00399@example.com,Chicago,United States,2025-10-29,VIP,True
+C00400,Taylor,Silva,customer00400@example.com,Porto,Portugal,2022-07-02,Regular,True
+C00401,Sofia,Rossi,customer00401@example.com,Lisbon,Portugal,2022-02-23,Loyal,True
+C00402,Casey,Santos,customer00402@example.com,Munich,Germany,2024-05-13,Loyal,False
+C00403,Alex,Brown,customer00403@example.com,Porto,Portugal,2022-06-18,New,True
+C00404,Olivia,Garcia,customer00404@example.com,Montreal,Canada,2024-04-06,VIP,True
+C00405,Emma,Miller,customer00405@example.com,Valencia,Spain,2026-07-13,Regular,True
+C00406,Liam,Rossi,customer00406@example.com,Marseille,France,2022-04-24,Regular,True
+C00407,Leo,Wilson,customer00407@example.com,Vancouver,Canada,2025-05-08,Regular,True
+C00408,Cameron,Miller,customer00408@example.com,Milan,Italy,2024-12-19,Regular,False
+C00409,Isla,Murphy,customer00409@example.com,Lisbon,Portugal,2022-01-30,Regular,False
+C00410,Leo,Lee,customer00410@example.com,Amsterdam,Netherlands,2024-03-08,VIP,True
+C00411,Emma,Garcia,customer00411@example.com,Lyon,France,2025-05-04,Loyal,False
+C00412,Riley,Garcia,customer00412@example.com,Utrecht,Netherlands,2022-04-13,VIP,False
+C00413,Sam,Martin,customer00413@example.com,Porto,Portugal,2025-06-24,New,True
+C00414,Sam,Johnson,customer00414@example.com,Amsterdam,Netherlands,2025-08-21,New,False
+C00415,Mia,Chen,customer00415@example.com,Milan,Italy,2022-11-25,VIP,False
+C00416,Noah,Wilson,customer00416@example.com,Seattle,United States,2025-12-26,New,True
+C00417,Isla,Lee,customer00417@example.com,Chicago,United States,2024-01-10,VIP,False
+C00418,Jordan,Miller,customer00418@example.com,Madrid,Spain,2025-01-31,Loyal,False
+C00419,Morgan,Garcia,customer00419@example.com,Bristol,United Kingdom,2025-04-13,Regular,True
+C00420,Riley,Garcia,customer00420@example.com,Rome,Italy,2023-09-23,Loyal,False
+C00421,Alex,Chen,customer00421@example.com,Chicago,United States,2023-09-20,VIP,False
+C00422,Jordan,Johnson,customer00422@example.com,Marseille,France,2024-05-09,Regular,True
+C00423,Liam,Davis,customer00423@example.com,Hamburg,Germany,2024-06-24,Loyal,False
+C00424,Avery,Johnson,customer00424@example.com,London,United Kingdom,2023-01-02,VIP,True
+C00425,Lucas,Brown,customer00425@example.com,Toronto,Canada,2023-10-20,Loyal,False
+C00426,Liam,Garcia,customer00426@example.com,Braga,Portugal,2022-12-04,VIP,False
+C00427,Morgan,Smith,customer00427@example.com,Munich,Germany,2023-01-17,Regular,True
+C00428,Taylor,Rossi,customer00428@example.com,London,United Kingdom,2026-03-01,Loyal,True
+C00429,Lucas,Rossi,customer00429@example.com,Florence,Italy,2022-06-19,New,True
+C00430,Noah,Costa,customer00430@example.com,Montreal,Canada,2026-06-14,VIP,True
+C00431,Riley,Patel,customer00431@example.com,Amsterdam,Netherlands,2023-11-03,Loyal,True
+C00432,Mia,Khan,customer00432@example.com,Chicago,United States,2023-05-11,Loyal,False
+C00433,Casey,Johnson,customer00433@example.com,Lisbon,Portugal,2025-05-22,Loyal,False
+C00434,Liam,Taylor,customer00434@example.com,Vancouver,Canada,2025-07-16,New,True
+C00435,Sofia,Chen,customer00435@example.com,Naples,Italy,2025-07-01,Regular,True
+C00436,Cameron,Garcia,customer00436@example.com,Seattle,United States,2023-09-01,New,True
+C00437,Isla,Andersson,customer00437@example.com,Vancouver,Canada,2023-10-24,New,True
+C00438,Riley,Costa,customer00438@example.com,Chicago,United States,2023-04-10,Regular,True
+C00439,Jordan,Chen,customer00439@example.com,Paris,France,2025-04-17,VIP,False
+C00440,Casey,Ferreira,customer00440@example.com,Hamburg,Germany,2024-07-24,Loyal,True
+C00441,Taylor,Murphy,customer00441@example.com,Seville,Spain,2023-12-20,Loyal,False
+C00442,Sofia,Patel,customer00442@example.com,London,United Kingdom,2024-03-28,VIP,False
+C00443,Liam,Brown,customer00443@example.com,Barcelona,Spain,2022-07-05,New,True
+C00444,Isla,Johnson,customer00444@example.com,Valencia,Spain,2025-10-17,Loyal,False
+C00445,Sam,Murphy,customer00445@example.com,Naples,Italy,2023-04-16,VIP,True
+C00446,Riley,Khan,customer00446@example.com,Coimbra,Portugal,2023-02-14,Regular,True
+C00447,Jordan,Murphy,customer00447@example.com,Florence,Italy,2023-01-29,Regular,True
+C00448,Lucas,Khan,customer00448@example.com,Braga,Portugal,2024-03-05,New,True
+C00449,Cameron,Miller,customer00449@example.com,Utrecht,Netherlands,2026-03-27,VIP,True
+C00450,Avery,Brown,customer00450@example.com,Valencia,Spain,2025-07-02,VIP,True
+C00451,Sam,Chen,customer00451@example.com,Amsterdam,Netherlands,2023-09-14,Regular,True
+C00452,Jamie,Chen,customer00452@example.com,Seattle,United States,2022-08-11,Loyal,True
+C00453,Sofia,Costa,customer00453@example.com,Lisbon,Portugal,2026-01-02,Loyal,True
+C00454,Noah,Brown,customer00454@example.com,Toronto,Canada,2023-09-20,Regular,False
+C00455,Jamie,Silva,customer00455@example.com,Munich,Germany,2022-04-11,New,True
+C00456,Jordan,Wilson,customer00456@example.com,Chicago,United States,2026-05-01,Loyal,False
+C00457,Mia,Andersson,customer00457@example.com,Eindhoven,Netherlands,2022-02-10,New,False
+C00458,Avery,Wilson,customer00458@example.com,Coimbra,Portugal,2026-01-14,VIP,True
+C00459,Lucas,Taylor,customer00459@example.com,Marseille,France,2024-01-20,Loyal,False
+C00460,Sam,Garcia,customer00460@example.com,Marseille,France,2026-02-21,New,False
+C00461,Jordan,Costa,customer00461@example.com,Milan,Italy,2023-09-02,Regular,True
+C00462,Jamie,Khan,customer00462@example.com,Cologne,Germany,2024-02-23,New,True
+C00463,Lucas,Brown,customer00463@example.com,Porto,Portugal,2024-09-14,New,True
+C00464,Sam,Ferreira,customer00464@example.com,Hamburg,Germany,2024-03-22,Loyal,True
+C00465,Noah,Wilson,customer00465@example.com,Naples,Italy,2024-02-07,Loyal,True
+C00466,Mia,Miller,customer00466@example.com,Cologne,Germany,2024-08-23,New,False
+C00467,Sofia,Wilson,customer00467@example.com,Braga,Portugal,2026-08-10,Loyal,True
+C00468,Lucas,Garcia,customer00468@example.com,Valencia,Spain,2022-07-04,Loyal,False
+C00469,Sam,Khan,customer00469@example.com,Utrecht,Netherlands,2022-04-27,Regular,False
+C00470,Sofia,Lee,customer00470@example.com,Paris,France,2025-12-12,VIP,False
+C00471,Casey,Smith,customer00471@example.com,Eindhoven,Netherlands,2022-07-21,Loyal,True
+C00472,Liam,Murphy,customer00472@example.com,Edinburgh,United Kingdom,2026-02-21,New,True
+C00473,Emma,Lee,customer00473@example.com,Cologne,Germany,2025-06-27,Loyal,True
+C00474,Cameron,Costa,customer00474@example.com,Vancouver,Canada,2023-04-01,Loyal,False
+C00475,Lucas,Brown,customer00475@example.com,Valencia,Spain,2024-01-05,Regular,True
+C00476,Taylor,Lee,customer00476@example.com,Utrecht,Netherlands,2023-08-09,Regular,True
+C00477,Liam,Santos,customer00477@example.com,Bristol,United Kingdom,2023-01-02,Loyal,True
+C00478,Mia,Johnson,customer00478@example.com,Edinburgh,United Kingdom,2022-10-16,New,True
+C00479,Lucas,Martin,customer00479@example.com,Madrid,Spain,2024-12-05,VIP,True
+C00480,Cameron,Chen,customer00480@example.com,Toronto,Canada,2026-06-02,Regular,False
+C00481,Jamie,Santos,customer00481@example.com,Nice,France,2022-01-06,VIP,True
+C00482,Emma,Costa,customer00482@example.com,Paris,France,2025-03-04,VIP,True
+C00483,Riley,Santos,customer00483@example.com,Amsterdam,Netherlands,2023-01-19,New,True
+C00484,Sam,Martin,customer00484@example.com,Chicago,United States,2025-10-12,Regular,False
+C00485,Taylor,Brown,customer00485@example.com,Seattle,United States,2025-07-31,VIP,False
+C00486,Liam,Rossi,customer00486@example.com,Naples,Italy,2022-08-27,New,False
+C00487,Mateo,Martin,customer00487@example.com,Braga,Portugal,2023-12-16,New,True
+C00488,Sofia,Martin,customer00488@example.com,Amsterdam,Netherlands,2023-02-04,New,False
+C00489,Avery,Wilson,customer00489@example.com,Hamburg,Germany,2024-08-12,Regular,True
+C00490,Noah,Andersson,customer00490@example.com,Valencia,Spain,2023-03-26,Regular,True
+C00491,Jordan,Miller,customer00491@example.com,Valencia,Spain,2025-04-04,VIP,False
+C00492,Leo,Andersson,customer00492@example.com,Montreal,Canada,2023-03-07,VIP,False
+C00493,Emma,Rossi,customer00493@example.com,Marseille,France,2024-09-10,Regular,False
+C00494,Noah,Smith,customer00494@example.com,Lyon,France,2023-10-06,Regular,True
+C00495,Jamie,Smith,customer00495@example.com,Lyon,France,2025-02-24,New,True
+C00496,Jordan,Murphy,customer00496@example.com,Utrecht,Netherlands,2022-01-08,New,False
+C00497,Morgan,Smith,customer00497@example.com,Lisbon,Portugal,2026-02-10,New,True
+C00498,Mia,Murphy,customer00498@example.com,Rome,Italy,2022-03-07,Loyal,True
+C00499,Casey,Martin,customer00499@example.com,New York,United States,2025-05-24,Loyal,True
+C00500,Morgan,Andersson,customer00500@example.com,Florence,Italy,2025-10-08,Regular,True
+C00501,Morgan,Andersson,customer00501@example.com,Rome,Italy,2023-07-30,Loyal,True
+C00502,Morgan,Rossi,customer00502@example.com,Barcelona,Spain,2025-06-24,Regular,True
+C00503,Sofia,Martin,customer00503@example.com,Bristol,United Kingdom,2022-10-21,VIP,True
+C00504,Riley,Silva,customer00504@example.com,Edinburgh,United Kingdom,2022-11-29,Regular,True
+C00505,Emma,Lee,customer00505@example.com,New York,United States,2025-06-13,New,False
+C00506,Morgan,Taylor,customer00506@example.com,Seville,Spain,2026-01-05,Regular,False
+C00507,Sofia,Garcia,customer00507@example.com,Madrid,Spain,2022-08-17,Loyal,True
+C00508,Mia,Miller,customer00508@example.com,Hamburg,Germany,2026-07-30,VIP,True
+C00509,Morgan,Costa,customer00509@example.com,Lisbon,Portugal,2023-02-18,Loyal,True
+C00510,Emma,Chen,customer00510@example.com,Amsterdam,Netherlands,2026-04-19,New,False
+C00511,Alex,Brown,customer00511@example.com,Porto,Portugal,2022-05-28,Loyal,True
+C00512,Mia,Ferreira,customer00512@example.com,Utrecht,Netherlands,2025-07-06,New,True
+C00513,Emma,Costa,customer00513@example.com,Amsterdam,Netherlands,2022-08-11,VIP,True
+C00514,Mia,Khan,customer00514@example.com,Naples,Italy,2022-12-07,VIP,True
+C00515,Riley,Johnson,customer00515@example.com,Milan,Italy,2023-02-09,New,False
+C00516,Morgan,Chen,customer00516@example.com,Nice,France,2023-05-08,VIP,False
+C00517,Leo,Murphy,customer00517@example.com,Marseille,France,2024-07-05,New,True
+C00518,Lucas,Rossi,customer00518@example.com,Paris,France,2025-09-26,VIP,True
+C00519,Jordan,Garcia,customer00519@example.com,Austin,United States,2022-07-21,Loyal,True
+C00520,Sofia,Taylor,customer00520@example.com,Porto,Portugal,2023-03-10,Loyal,False
+C00521,Sofia,Ferreira,customer00521@example.com,Toronto,Canada,2024-05-22,VIP,True
+C00522,Lucas,Wilson,customer00522@example.com,Cologne,Germany,2023-11-15,Regular,False
+C00523,Leo,Silva,customer00523@example.com,Toronto,Canada,2024-12-10,Regular,True
+C00524,Lucas,Rossi,customer00524@example.com,Vancouver,Canada,2023-11-10,New,True
+C00525,Emma,Lee,customer00525@example.com,Austin,United States,2025-08-30,Loyal,False
+C00526,Sofia,Lee,customer00526@example.com,Coimbra,Portugal,2024-12-22,VIP,True
+C00527,Taylor,Patel,customer00527@example.com,Cologne,Germany,2023-10-30,VIP,False
+C00528,Lucas,Patel,customer00528@example.com,Valencia,Spain,2026-04-09,New,False
+C00529,Alex,Johnson,customer00529@example.com,Seattle,United States,2022-05-04,VIP,True
+C00530,Mateo,Davis,customer00530@example.com,Lisbon,Portugal,2023-01-23,New,False
+C00531,Sofia,Davis,customer00531@example.com,Manchester,United Kingdom,2024-07-09,VIP,True
+C00532,Olivia,Silva,customer00532@example.com,Rotterdam,Netherlands,2023-06-04,VIP,False
+C00533,Mateo,Ferreira,customer00533@example.com,Eindhoven,Netherlands,2024-10-21,Loyal,False
+C00534,Morgan,Johnson,customer00534@example.com,Chicago,United States,2022-08-07,New,False
+C00535,Olivia,Miller,customer00535@example.com,Utrecht,Netherlands,2022-06-30,New,True
+C00536,Riley,Rossi,customer00536@example.com,Porto,Portugal,2025-05-23,VIP,False
+C00537,Sam,Ferreira,customer00537@example.com,Barcelona,Spain,2022-11-15,Regular,False
+C00538,Noah,Martin,customer00538@example.com,Seville,Spain,2024-06-15,Regular,False
+C00539,Morgan,Chen,customer00539@example.com,Amsterdam,Netherlands,2022-10-02,New,True
+C00540,Mia,Taylor,customer00540@example.com,Chicago,United States,2025-06-27,VIP,True
+C00541,Sofia,Silva,customer00541@example.com,Coimbra,Portugal,2026-08-05,VIP,True
+C00542,Riley,Taylor,customer00542@example.com,Vancouver,Canada,2023-02-10,Regular,True
+C00543,Noah,Ferreira,customer00543@example.com,Valencia,Spain,2024-05-08,VIP,True
+C00544,Leo,Lee,customer00544@example.com,Florence,Italy,2024-09-17,VIP,False
+C00545,Cameron,Patel,customer00545@example.com,Rotterdam,Netherlands,2026-06-22,Regular,True
+C00546,Leo,Andersson,customer00546@example.com,Florence,Italy,2026-04-02,Loyal,False
+C00547,Jamie,Martin,customer00547@example.com,Vancouver,Canada,2023-05-08,Loyal,True
+C00548,Casey,Costa,customer00548@example.com,Utrecht,Netherlands,2025-02-26,New,True
+C00549,Mateo,Rossi,customer00549@example.com,Eindhoven,Netherlands,2023-07-27,Loyal,False
+C00550,Alex,Andersson,customer00550@example.com,Rome,Italy,2025-09-13,New,False
+C00551,Casey,Silva,customer00551@example.com,Rome,Italy,2025-10-16,Regular,False
+C00552,Riley,Miller,customer00552@example.com,Bristol,United Kingdom,2026-04-10,Regular,True
+C00553,Cameron,Martin,customer00553@example.com,Lisbon,Portugal,2023-08-28,Loyal,True
+C00554,Morgan,Ferreira,customer00554@example.com,Chicago,United States,2024-12-20,VIP,False
+C00555,Sofia,Miller,customer00555@example.com,Berlin,Germany,2023-01-13,VIP,True
+C00556,Liam,Santos,customer00556@example.com,Rome,Italy,2022-06-09,New,False
+C00557,Jamie,Ferreira,customer00557@example.com,Edinburgh,United Kingdom,2022-06-15,Regular,False
+C00558,Isla,Davis,customer00558@example.com,Rotterdam,Netherlands,2023-04-28,Regular,True
+C00559,Mia,Costa,customer00559@example.com,London,United Kingdom,2024-11-03,Regular,False
+C00560,Sofia,Johnson,customer00560@example.com,Nice,France,2026-07-24,New,True
+C00561,Sam,Davis,customer00561@example.com,Florence,Italy,2023-03-01,Regular,True
+C00562,Isla,Khan,customer00562@example.com,Paris,France,2025-08-02,Loyal,True
+C00563,Casey,Silva,customer00563@example.com,Chicago,United States,2023-05-16,Loyal,False
+C00564,Leo,Miller,customer00564@example.com,Coimbra,Portugal,2025-01-24,Loyal,True
+C00565,Emma,Andersson,customer00565@example.com,Barcelona,Spain,2024-02-14,Regular,False
+C00566,Taylor,Andersson,customer00566@example.com,Vancouver,Canada,2023-01-10,VIP,True
+C00567,Mateo,Murphy,customer00567@example.com,Toronto,Canada,2024-10-26,Loyal,True
+C00568,Jamie,Santos,customer00568@example.com,Hamburg,Germany,2024-04-22,Loyal,True
+C00569,Jamie,Ferreira,customer00569@example.com,Edinburgh,United Kingdom,2025-10-23,New,True
+C00570,Olivia,Patel,customer00570@example.com,Barcelona,Spain,2026-01-10,Regular,True
+C00571,Emma,Murphy,customer00571@example.com,Lisbon,Portugal,2023-12-09,VIP,True
+C00572,Mateo,Miller,customer00572@example.com,London,United Kingdom,2026-05-26,Loyal,False
+C00573,Sofia,Patel,customer00573@example.com,Calgary,Canada,2024-07-05,New,False
+C00574,Jamie,Santos,customer00574@example.com,London,United Kingdom,2023-03-14,New,False
+C00575,Mateo,Davis,customer00575@example.com,Paris,France,2025-06-03,New,True
+C00576,Jamie,Chen,customer00576@example.com,Berlin,Germany,2026-02-14,Regular,True
+C00577,Liam,Garcia,customer00577@example.com,Vancouver,Canada,2023-11-28,New,True
+C00578,Emma,Silva,customer00578@example.com,New York,United States,2025-08-17,New,True
+C00579,Riley,Khan,customer00579@example.com,Lisbon,Portugal,2023-11-24,Regular,False
+C00580,Liam,Murphy,customer00580@example.com,Edinburgh,United Kingdom,2022-02-16,VIP,False
+C00581,Emma,Smith,customer00581@example.com,Naples,Italy,2022-07-03,New,False
+C00582,Alex,Ferreira,customer00582@example.com,Toronto,Canada,2024-12-16,New,True
+C00583,Olivia,Andersson,customer00583@example.com,Madrid,Spain,2022-06-24,Loyal,True
+C00584,Leo,Garcia,customer00584@example.com,Bristol,United Kingdom,2024-03-20,VIP,False
+C00585,Noah,Smith,customer00585@example.com,Naples,Italy,2023-06-12,Regular,False
+C00586,Avery,Brown,customer00586@example.com,Calgary,Canada,2022-12-09,Loyal,False
+C00587,Cameron,Wilson,customer00587@example.com,Paris,France,2022-04-09,Regular,True
+C00588,Jordan,Smith,customer00588@example.com,Seville,Spain,2023-08-18,New,True
+C00589,Jamie,Wilson,customer00589@example.com,Manchester,United Kingdom,2023-03-24,VIP,False
+C00590,Casey,Costa,customer00590@example.com,Vancouver,Canada,2026-07-11,Regular,False
+C00591,Jamie,Johnson,customer00591@example.com,Manchester,United Kingdom,2025-11-05,New,True
+C00592,Mia,Davis,customer00592@example.com,Toronto,Canada,2023-07-19,Loyal,True
+C00593,Sam,Johnson,customer00593@example.com,Barcelona,Spain,2022-08-15,VIP,True
+C00594,Olivia,Brown,customer00594@example.com,Rotterdam,Netherlands,2022-06-03,New,True
+C00595,Leo,Garcia,customer00595@example.com,Manchester,United Kingdom,2022-04-15,Loyal,True
+C00596,Mia,Santos,customer00596@example.com,Austin,United States,2026-08-10,Regular,True
+C00597,Emma,Chen,customer00597@example.com,Rotterdam,Netherlands,2024-06-16,New,True
+C00598,Avery,Lee,customer00598@example.com,Eindhoven,Netherlands,2025-11-07,Loyal,False
+C00599,Casey,Santos,customer00599@example.com,Eindhoven,Netherlands,2022-03-05,VIP,False
+C00600,Olivia,Miller,customer00600@example.com,Seattle,United States,2024-12-08,New,False
+C00601,Leo,Garcia,customer00601@example.com,Marseille,France,2024-01-18,Regular,False
+C00602,Jamie,Khan,customer00602@example.com,Toronto,Canada,2024-06-06,New,True
+C00603,Sofia,Smith,customer00603@example.com,Coimbra,Portugal,2025-04-12,Regular,True
+C00604,Mateo,Khan,customer00604@example.com,Coimbra,Portugal,2023-08-12,Regular,True
+C00605,Noah,Lee,customer00605@example.com,Utrecht,Netherlands,2023-12-17,Regular,True
+C00606,Sofia,Andersson,customer00606@example.com,New York,United States,2025-09-16,VIP,True
+C00607,Sofia,Smith,customer00607@example.com,Rotterdam,Netherlands,2025-07-07,Regular,False
+C00608,Casey,Patel,customer00608@example.com,Vancouver,Canada,2023-02-23,Regular,True
+C00609,Lucas,Wilson,customer00609@example.com,Paris,France,2026-06-08,Regular,False
+C00610,Avery,Garcia,customer00610@example.com,Austin,United States,2025-03-12,Loyal,True
+C00611,Jordan,Martin,customer00611@example.com,Hamburg,Germany,2026-02-07,VIP,True
+C00612,Mia,Silva,customer00612@example.com,New York,United States,2025-07-24,Loyal,True
+C00613,Sofia,Khan,customer00613@example.com,Valencia,Spain,2024-02-09,Regular,False
+C00614,Noah,Wilson,customer00614@example.com,Rome,Italy,2025-03-17,Loyal,True
+C00615,Avery,Andersson,customer00615@example.com,Naples,Italy,2026-08-02,Loyal,True
+C00616,Lucas,Rossi,customer00616@example.com,Amsterdam,Netherlands,2024-08-25,Regular,True
+C00617,Riley,Lee,customer00617@example.com,New York,United States,2023-04-29,Loyal,True
+C00618,Casey,Costa,customer00618@example.com,Munich,Germany,2024-11-23,Loyal,False
+C00619,Avery,Chen,customer00619@example.com,Valencia,Spain,2026-04-22,New,False
+C00620,Lucas,Rossi,customer00620@example.com,Chicago,United States,2022-08-18,Regular,False
+C00621,Alex,Lee,customer00621@example.com,Rome,Italy,2024-08-09,Regular,True
+C00622,Casey,Andersson,customer00622@example.com,Paris,France,2025-03-06,Regular,True
+C00623,Riley,Khan,customer00623@example.com,Porto,Portugal,2022-03-29,VIP,True
+C00624,Cameron,Garcia,customer00624@example.com,Porto,Portugal,2023-11-27,VIP,True
+C00625,Lucas,Costa,customer00625@example.com,Chicago,United States,2023-07-17,VIP,False
+C00626,Isla,Costa,customer00626@example.com,Marseille,France,2024-01-20,Regular,True
+C00627,Mia,Ferreira,customer00627@example.com,Amsterdam,Netherlands,2025-12-08,Regular,True
+C00628,Noah,Brown,customer00628@example.com,Rome,Italy,2025-11-11,New,False
+C00629,Sofia,Andersson,customer00629@example.com,Cologne,Germany,2026-06-22,Regular,True
+C00630,Riley,Rossi,customer00630@example.com,Madrid,Spain,2024-03-14,New,True
+C00631,Lucas,Brown,customer00631@example.com,Madrid,Spain,2025-05-11,VIP,True
+C00632,Liam,Wilson,customer00632@example.com,Toronto,Canada,2026-04-27,VIP,True
+C00633,Lucas,Murphy,customer00633@example.com,Hamburg,Germany,2024-12-27,New,False
+C00634,Casey,Khan,customer00634@example.com,Naples,Italy,2024-10-20,Regular,True
+C00635,Cameron,Ferreira,customer00635@example.com,Seville,Spain,2023-11-28,Loyal,True
+C00636,Alex,Smith,customer00636@example.com,Berlin,Germany,2024-05-26,New,False
+C00637,Jamie,Santos,customer00637@example.com,Naples,Italy,2023-07-24,Loyal,True
+C00638,Casey,Chen,customer00638@example.com,Valencia,Spain,2024-04-18,Loyal,False
+C00639,Liam,Taylor,customer00639@example.com,Montreal,Canada,2024-05-22,Loyal,True
+C00640,Jamie,Chen,customer00640@example.com,Naples,Italy,2024-02-05,Regular,True
+C00641,Mateo,Davis,customer00641@example.com,Eindhoven,Netherlands,2022-09-02,Loyal,True
+C00642,Isla,Wilson,customer00642@example.com,Edinburgh,United Kingdom,2022-06-11,Regular,True
+C00643,Avery,Patel,customer00643@example.com,Barcelona,Spain,2023-09-16,New,False
+C00644,Sofia,Murphy,customer00644@example.com,Hamburg,Germany,2025-07-31,New,True
+C00645,Noah,Smith,customer00645@example.com,Paris,France,2023-01-02,Regular,True
+C00646,Leo,Chen,customer00646@example.com,New York,United States,2024-08-26,New,False
+C00647,Avery,Wilson,customer00647@example.com,London,United Kingdom,2026-07-02,New,False
+C00648,Noah,Ferreira,customer00648@example.com,Florence,Italy,2022-10-12,New,True
+C00649,Lucas,Patel,customer00649@example.com,Paris,France,2023-11-03,Regular,True
+C00650,Cameron,Martin,customer00650@example.com,Toronto,Canada,2024-12-26,Regular,False
+C00651,Jordan,Wilson,customer00651@example.com,Lyon,France,2022-09-18,New,False
+C00652,Taylor,Khan,customer00652@example.com,Nice,France,2023-01-28,Loyal,True
+C00653,Noah,Taylor,customer00653@example.com,Milan,Italy,2022-09-23,New,False
+C00654,Taylor,Davis,customer00654@example.com,Valencia,Spain,2025-07-09,Loyal,False
+C00655,Sam,Lee,customer00655@example.com,Rotterdam,Netherlands,2025-10-03,VIP,True
+C00656,Isla,Smith,customer00656@example.com,Florence,Italy,2023-01-16,Regular,True
+C00657,Sofia,Johnson,customer00657@example.com,Rome,Italy,2025-03-05,Loyal,True
+C00658,Morgan,Andersson,customer00658@example.com,Utrecht,Netherlands,2023-03-23,Loyal,False
+C00659,Noah,Taylor,customer00659@example.com,Seattle,United States,2022-01-15,Regular,True
+C00660,Mia,Patel,customer00660@example.com,Amsterdam,Netherlands,2026-08-11,VIP,False
+C00661,Sam,Garcia,customer00661@example.com,Seville,Spain,2025-05-11,Regular,False
+C00662,Emma,Chen,customer00662@example.com,Hamburg,Germany,2026-01-01,New,True
+C00663,Avery,Miller,customer00663@example.com,London,United Kingdom,2023-10-07,VIP,False
+C00664,Taylor,Davis,customer00664@example.com,Rotterdam,Netherlands,2024-06-17,VIP,True
+C00665,Olivia,Martin,customer00665@example.com,Utrecht,Netherlands,2026-05-15,Regular,False
+C00666,Lucas,Martin,customer00666@example.com,Munich,Germany,2024-01-18,Regular,False
+C00667,Jamie,Lee,customer00667@example.com,Manchester,United Kingdom,2026-04-12,Regular,False
+C00668,Casey,Johnson,customer00668@example.com,Amsterdam,Netherlands,2026-03-21,New,True
+C00669,Leo,Smith,customer00669@example.com,New York,United States,2022-03-06,VIP,True
+C00670,Leo,Santos,customer00670@example.com,Eindhoven,Netherlands,2023-06-30,Loyal,True
+C00671,Riley,Andersson,customer00671@example.com,Austin,United States,2022-10-24,VIP,False
+C00672,Isla,Brown,customer00672@example.com,Berlin,Germany,2024-05-09,VIP,True
+C00673,Mateo,Silva,customer00673@example.com,Austin,United States,2025-02-27,VIP,True
+C00674,Mia,Johnson,customer00674@example.com,Nice,France,2025-06-27,Loyal,True
+C00675,Alex,Martin,customer00675@example.com,Coimbra,Portugal,2024-06-15,New,True
+C00676,Olivia,Ferreira,customer00676@example.com,Utrecht,Netherlands,2022-08-05,Regular,False
+C00677,Sam,Lee,customer00677@example.com,Montreal,Canada,2026-08-03,VIP,True
+C00678,Olivia,Costa,customer00678@example.com,Eindhoven,Netherlands,2024-01-29,VIP,False
+C00679,Liam,Wilson,customer00679@example.com,Hamburg,Germany,2026-08-01,VIP,True
+C00680,Mia,Costa,customer00680@example.com,Manchester,United Kingdom,2024-07-30,Regular,True
+C00681,Sam,Lee,customer00681@example.com,Seville,Spain,2022-07-10,VIP,False
+C00682,Casey,Brown,customer00682@example.com,Cologne,Germany,2022-10-28,New,True
+C00683,Liam,Rossi,customer00683@example.com,Lyon,France,2025-03-14,Loyal,True
+C00684,Cameron,Khan,customer00684@example.com,New York,United States,2022-04-21,VIP,True
+C00685,Riley,Silva,customer00685@example.com,Barcelona,Spain,2025-09-30,Loyal,False
+C00686,Morgan,Patel,customer00686@example.com,Austin,United States,2022-02-06,Loyal,True
+C00687,Olivia,Davis,customer00687@example.com,Utrecht,Netherlands,2024-06-01,Loyal,True
+C00688,Liam,Johnson,customer00688@example.com,Braga,Portugal,2024-10-28,Regular,True
+C00689,Riley,Miller,customer00689@example.com,Montreal,Canada,2023-10-13,Loyal,False
+C00690,Lucas,Patel,customer00690@example.com,Toronto,Canada,2022-05-03,VIP,False
+C00691,Mia,Brown,customer00691@example.com,Manchester,United Kingdom,2022-08-03,Loyal,True
+C00692,Leo,Taylor,customer00692@example.com,Naples,Italy,2022-01-19,New,False
+C00693,Riley,Santos,customer00693@example.com,Barcelona,Spain,2023-07-28,Loyal,True
+C00694,Cameron,Khan,customer00694@example.com,Eindhoven,Netherlands,2024-07-23,Loyal,True
+C00695,Olivia,Taylor,customer00695@example.com,Seattle,United States,2025-10-06,VIP,False
+C00696,Riley,Smith,customer00696@example.com,Lyon,France,2025-01-26,Regular,True
+C00697,Taylor,Martin,customer00697@example.com,Manchester,United Kingdom,2026-06-20,VIP,True
+C00698,Morgan,Garcia,customer00698@example.com,Seville,Spain,2026-06-09,New,True
+C00699,Noah,Andersson,customer00699@example.com,Lisbon,Portugal,2026-04-15,New,True
+C00700,Leo,Brown,customer00700@example.com,London,United Kingdom,2024-03-22,VIP,True
+C00701,Avery,Lee,customer00701@example.com,Bristol,United Kingdom,2025-06-01,VIP,True
+C00702,Casey,Andersson,customer00702@example.com,Lyon,France,2022-03-20,New,False
+C00703,Olivia,Santos,customer00703@example.com,Coimbra,Portugal,2023-09-03,VIP,True
+C00704,Sam,Davis,customer00704@example.com,Calgary,Canada,2022-02-01,Regular,False
+C00705,Riley,Taylor,customer00705@example.com,Calgary,Canada,2023-02-26,VIP,False
+C00706,Mateo,Miller,customer00706@example.com,Montreal,Canada,2024-11-03,VIP,False
+C00707,Avery,Garcia,customer00707@example.com,Calgary,Canada,2023-01-12,Loyal,True
+C00708,Liam,Khan,customer00708@example.com,Rotterdam,Netherlands,2025-04-24,Loyal,True
+C00709,Alex,Andersson,customer00709@example.com,Porto,Portugal,2024-11-21,Loyal,True
+C00710,Lucas,Davis,customer00710@example.com,London,United Kingdom,2024-10-22,VIP,True
+C00711,Cameron,Smith,customer00711@example.com,Seattle,United States,2026-01-10,Loyal,True
+C00712,Alex,Davis,customer00712@example.com,Hamburg,Germany,2023-01-16,Regular,True
+C00713,Mateo,Chen,customer00713@example.com,Naples,Italy,2022-05-22,Regular,False
+C00714,Noah,Murphy,customer00714@example.com,Lyon,France,2022-10-28,Loyal,False
+C00715,Liam,Lee,customer00715@example.com,Valencia,Spain,2024-01-12,Loyal,False
+C00716,Sam,Chen,customer00716@example.com,Vancouver,Canada,2022-12-09,New,True
+C00717,Casey,Miller,customer00717@example.com,Paris,France,2023-06-01,VIP,False
+C00718,Sam,Ferreira,customer00718@example.com,Seattle,United States,2026-04-22,Regular,True
+C00719,Alex,Brown,customer00719@example.com,Amsterdam,Netherlands,2026-01-24,New,False
+C00720,Morgan,Miller,customer00720@example.com,Marseille,France,2025-07-21,Regular,False
+C00721,Alex,Lee,customer00721@example.com,New York,United States,2023-01-31,Regular,True
+C00722,Lucas,Martin,customer00722@example.com,Braga,Portugal,2026-07-09,VIP,True
+C00723,Lucas,Wilson,customer00723@example.com,Edinburgh,United Kingdom,2022-04-24,New,True
+C00724,Taylor,Brown,customer00724@example.com,Amsterdam,Netherlands,2025-12-15,Loyal,True
+C00725,Taylor,Davis,customer00725@example.com,Naples,Italy,2024-03-28,Regular,True
+C00726,Sam,Murphy,customer00726@example.com,Berlin,Germany,2023-12-11,New,True
+C00727,Noah,Patel,customer00727@example.com,Munich,Germany,2025-01-31,New,True
+C00728,Mia,Johnson,customer00728@example.com,Munich,Germany,2025-06-11,VIP,False
+C00729,Cameron,Santos,customer00729@example.com,Milan,Italy,2022-11-08,New,True
+C00730,Sofia,Johnson,customer00730@example.com,Montreal,Canada,2025-12-14,VIP,True
+C00731,Jamie,Wilson,customer00731@example.com,London,United Kingdom,2024-07-15,Regular,False
+C00732,Avery,Chen,customer00732@example.com,Valencia,Spain,2023-06-15,New,False
+C00733,Sam,Taylor,customer00733@example.com,Paris,France,2022-02-09,VIP,True
+C00734,Alex,Silva,customer00734@example.com,Cologne,Germany,2023-09-20,Regular,True
+C00735,Taylor,Lee,customer00735@example.com,Rotterdam,Netherlands,2025-05-22,VIP,False
+C00736,Leo,Santos,customer00736@example.com,Madrid,Spain,2024-02-28,New,False
+C00737,Casey,Davis,customer00737@example.com,Amsterdam,Netherlands,2022-06-16,Regular,False
+C00738,Avery,Santos,customer00738@example.com,Austin,United States,2023-01-01,VIP,True
+C00739,Alex,Murphy,customer00739@example.com,Hamburg,Germany,2022-12-06,Regular,True
+C00740,Jordan,Rossi,customer00740@example.com,Edinburgh,United Kingdom,2025-12-18,Loyal,True
+C00741,Lucas,Martin,customer00741@example.com,Vancouver,Canada,2024-03-22,Loyal,True
+C00742,Mia,Khan,customer00742@example.com,Rotterdam,Netherlands,2026-04-25,New,False
+C00743,Casey,Patel,customer00743@example.com,Montreal,Canada,2024-12-30,Loyal,True
+C00744,Olivia,Patel,customer00744@example.com,Toronto,Canada,2026-08-06,VIP,True
+C00745,Alex,Ferreira,customer00745@example.com,Marseille,France,2025-02-14,Regular,True
+C00746,Taylor,Davis,customer00746@example.com,Eindhoven,Netherlands,2025-02-20,Regular,True
+C00747,Lucas,Davis,customer00747@example.com,Vancouver,Canada,2023-12-07,Loyal,False
+C00748,Liam,Santos,customer00748@example.com,Amsterdam,Netherlands,2024-03-19,New,True
+C00749,Taylor,Silva,customer00749@example.com,Vancouver,Canada,2024-05-19,Regular,False
+C00750,Jamie,Johnson,customer00750@example.com,Coimbra,Portugal,2023-07-24,Regular,True
+C00751,Jordan,Taylor,customer00751@example.com,Seville,Spain,2023-06-24,VIP,True
+C00752,Leo,Taylor,customer00752@example.com,Montreal,Canada,2025-12-03,New,False
+C00753,Avery,Ferreira,customer00753@example.com,Amsterdam,Netherlands,2023-03-04,New,True
+C00754,Lucas,Garcia,customer00754@example.com,Cologne,Germany,2025-01-11,New,False
+C00755,Mateo,Chen,customer00755@example.com,Utrecht,Netherlands,2025-03-18,New,True
+C00756,Sofia,Silva,customer00756@example.com,London,United Kingdom,2024-04-11,Loyal,True
+C00757,Jamie,Andersson,customer00757@example.com,Madrid,Spain,2022-11-15,New,True
+C00758,Mateo,Murphy,customer00758@example.com,Munich,Germany,2025-03-14,Regular,True
+C00759,Avery,Taylor,customer00759@example.com,Vancouver,Canada,2024-02-13,VIP,True
+C00760,Isla,Wilson,customer00760@example.com,Seville,Spain,2022-08-26,VIP,True
+C00761,Riley,Costa,customer00761@example.com,Seville,Spain,2024-07-09,Loyal,True
+C00762,Mateo,Ferreira,customer00762@example.com,Nice,France,2024-06-06,Loyal,True
+C00763,Mateo,Santos,customer00763@example.com,Utrecht,Netherlands,2025-03-11,VIP,True
+C00764,Emma,Ferreira,customer00764@example.com,Milan,Italy,2024-11-10,Regular,False
+C00765,Mateo,Khan,customer00765@example.com,Florence,Italy,2025-07-15,VIP,True
+C00766,Noah,Smith,customer00766@example.com,New York,United States,2022-07-04,Loyal,True
+C00767,Sofia,Brown,customer00767@example.com,Braga,Portugal,2023-07-25,New,True
+C00768,Avery,Martin,customer00768@example.com,Bristol,United Kingdom,2024-02-16,New,False
+C00769,Mateo,Andersson,customer00769@example.com,Manchester,United Kingdom,2022-01-10,New,True
+C00770,Mia,Wilson,customer00770@example.com,Porto,Portugal,2023-10-05,Regular,True
+C00771,Olivia,Taylor,customer00771@example.com,Manchester,United Kingdom,2022-09-04,Regular,True
+C00772,Cameron,Garcia,customer00772@example.com,Edinburgh,United Kingdom,2022-02-07,Regular,True
+C00773,Emma,Rossi,customer00773@example.com,Barcelona,Spain,2025-12-23,VIP,True
+C00774,Leo,Miller,customer00774@example.com,Madrid,Spain,2023-12-18,VIP,False
+C00775,Jordan,Santos,customer00775@example.com,Valencia,Spain,2025-11-18,VIP,True
+C00776,Morgan,Lee,customer00776@example.com,Rome,Italy,2026-05-22,VIP,True
+C00777,Cameron,Andersson,customer00777@example.com,Lisbon,Portugal,2023-02-25,Loyal,True
+C00778,Isla,Brown,customer00778@example.com,Montreal,Canada,2025-07-22,Regular,False
+C00779,Jordan,Murphy,customer00779@example.com,Nice,France,2024-05-02,New,False
+C00780,Liam,Miller,customer00780@example.com,Cologne,Germany,2024-12-11,Regular,False
+C00781,Emma,Garcia,customer00781@example.com,Nice,France,2025-06-07,New,True
+C00782,Noah,Khan,customer00782@example.com,Toronto,Canada,2022-03-13,VIP,True
+C00783,Liam,Brown,customer00783@example.com,Vancouver,Canada,2024-06-30,VIP,True
+C00784,Jamie,Rossi,customer00784@example.com,Calgary,Canada,2022-09-07,Regular,False
+C00785,Leo,Andersson,customer00785@example.com,Vancouver,Canada,2022-11-20,Regular,True
+C00786,Sam,Chen,customer00786@example.com,Valencia,Spain,2022-01-28,New,False
+C00787,Liam,Chen,customer00787@example.com,Valencia,Spain,2024-05-21,Loyal,True
+C00788,Emma,Wilson,customer00788@example.com,Berlin,Germany,2023-07-05,Loyal,False
+C00789,Olivia,Ferreira,customer00789@example.com,Nice,France,2023-05-10,Regular,True
+C00790,Jordan,Lee,customer00790@example.com,Chicago,United States,2024-03-18,Loyal,True
+C00791,Taylor,Johnson,customer00791@example.com,Paris,France,2025-05-19,Regular,True
+C00792,Cameron,Smith,customer00792@example.com,Marseille,France,2026-05-27,New,True
+C00793,Mia,Rossi,customer00793@example.com,London,United Kingdom,2022-03-19,Loyal,True
+C00794,Mateo,Martin,customer00794@example.com,Munich,Germany,2022-06-04,Loyal,False
+C00795,Lucas,Ferreira,customer00795@example.com,Vancouver,Canada,2025-05-26,New,False
+C00796,Isla,Andersson,customer00796@example.com,Rome,Italy,2024-05-04,Loyal,True
+C00797,Jordan,Miller,customer00797@example.com,Lyon,France,2026-02-06,Loyal,False
+C00798,Mia,Smith,customer00798@example.com,Lisbon,Portugal,2024-05-07,VIP,True
+C00799,Olivia,Johnson,customer00799@example.com,London,United Kingdom,2022-08-08,Loyal,False
+C00800,Avery,Murphy,customer00800@example.com,Rome,Italy,2023-04-21,Loyal,True
+C00801,Leo,Davis,customer00801@example.com,New York,United States,2023-07-14,Regular,False
+C00802,Sofia,Patel,customer00802@example.com,Berlin,Germany,2024-06-21,New,True
+C00803,Sofia,Miller,customer00803@example.com,Hamburg,Germany,2025-04-16,VIP,True
+C00804,Riley,Smith,customer00804@example.com,Florence,Italy,2023-05-28,Loyal,True
+C00805,Cameron,Lee,customer00805@example.com,Utrecht,Netherlands,2024-08-15,New,False
+C00806,Noah,Smith,customer00806@example.com,Bristol,United Kingdom,2022-12-07,Regular,True
+C00807,Emma,Murphy,customer00807@example.com,Lyon,France,2024-05-11,New,True
+C00808,Sofia,Ferreira,customer00808@example.com,Milan,Italy,2025-02-21,VIP,True
+C00809,Isla,Brown,customer00809@example.com,Cologne,Germany,2023-11-12,Loyal,False
+C00810,Mia,Davis,customer00810@example.com,Rotterdam,Netherlands,2023-08-17,Regular,True
+C00811,Isla,Davis,customer00811@example.com,Lyon,France,2025-01-15,Regular,False
+C00812,Sofia,Brown,customer00812@example.com,Edinburgh,United Kingdom,2023-09-07,Regular,True
+C00813,Emma,Garcia,customer00813@example.com,Paris,France,2023-03-28,Regular,False
+C00814,Casey,Smith,customer00814@example.com,Utrecht,Netherlands,2022-12-30,VIP,True
+C00815,Cameron,Patel,customer00815@example.com,Florence,Italy,2025-06-14,Regular,True
+C00816,Morgan,Brown,customer00816@example.com,Munich,Germany,2022-03-08,New,True
+C00817,Leo,Taylor,customer00817@example.com,Manchester,United Kingdom,2026-06-08,Regular,False
+C00818,Alex,Wilson,customer00818@example.com,Berlin,Germany,2023-02-10,VIP,True
+C00819,Sofia,Ferreira,customer00819@example.com,Nice,France,2023-05-20,Loyal,False
+C00820,Noah,Rossi,customer00820@example.com,Nice,France,2025-10-03,Regular,True
+C00821,Jamie,Lee,customer00821@example.com,Paris,France,2022-09-14,VIP,False
+C00822,Sam,Chen,customer00822@example.com,Porto,Portugal,2025-04-22,Regular,False
+C00823,Taylor,Costa,customer00823@example.com,Cologne,Germany,2024-04-10,VIP,True
+C00824,Mia,Lee,customer00824@example.com,Eindhoven,Netherlands,2023-08-04,VIP,True
+C00825,Leo,Murphy,customer00825@example.com,Braga,Portugal,2025-11-04,VIP,True
+C00826,Sofia,Silva,customer00826@example.com,Toronto,Canada,2024-06-25,VIP,True
+C00827,Jordan,Lee,customer00827@example.com,Seattle,United States,2023-08-15,New,False
+C00828,Noah,Andersson,customer00828@example.com,Toronto,Canada,2022-01-25,Regular,True
+C00829,Mia,Murphy,customer00829@example.com,Bristol,United Kingdom,2023-03-16,Loyal,True
+C00830,Riley,Chen,customer00830@example.com,Austin,United States,2022-03-09,New,True
+C00831,Casey,Patel,customer00831@example.com,Calgary,Canada,2023-07-25,New,True
+C00832,Morgan,Costa,customer00832@example.com,Vancouver,Canada,2023-04-11,VIP,True
+C00833,Emma,Patel,customer00833@example.com,Rome,Italy,2023-04-10,Regular,True
+C00834,Isla,Martin,customer00834@example.com,Seattle,United States,2022-11-25,New,True
+C00835,Emma,Costa,customer00835@example.com,London,United Kingdom,2026-07-25,New,True
+C00836,Mia,Wilson,customer00836@example.com,Madrid,Spain,2023-07-31,VIP,True
+C00837,Leo,Costa,customer00837@example.com,Calgary,Canada,2024-10-24,VIP,True
+C00838,Riley,Santos,customer00838@example.com,Porto,Portugal,2022-02-12,Regular,False
+C00839,Riley,Silva,customer00839@example.com,Nice,France,2024-10-16,Loyal,False
+C00840,Mia,Miller,customer00840@example.com,Manchester,United Kingdom,2026-08-12,New,True
+C00841,Jamie,Smith,customer00841@example.com,Marseille,France,2025-09-20,New,True
+C00842,Lucas,Rossi,customer00842@example.com,New York,United States,2024-06-23,VIP,False
+C00843,Jamie,Taylor,customer00843@example.com,Cologne,Germany,2022-04-26,VIP,False
+C00844,Mia,Garcia,customer00844@example.com,Rome,Italy,2025-07-24,Regular,False
+C00845,Sam,Ferreira,customer00845@example.com,Vancouver,Canada,2022-10-16,New,False
+C00846,Casey,Silva,customer00846@example.com,Marseille,France,2024-01-09,New,False
+C00847,Jordan,Taylor,customer00847@example.com,Marseille,France,2025-07-23,Loyal,False
+C00848,Jordan,Johnson,customer00848@example.com,Seville,Spain,2023-06-09,Regular,True
+C00849,Cameron,Ferreira,customer00849@example.com,Lyon,France,2026-04-26,VIP,False
+C00850,Jordan,Garcia,customer00850@example.com,Utrecht,Netherlands,2026-08-18,Loyal,True
+C00851,Noah,Garcia,customer00851@example.com,Eindhoven,Netherlands,2023-04-16,New,True
+C00852,Lucas,Brown,customer00852@example.com,London,United Kingdom,2025-01-20,Loyal,False
+C00853,Sofia,Chen,customer00853@example.com,Rotterdam,Netherlands,2025-06-10,Regular,True
+C00854,Morgan,Taylor,customer00854@example.com,Lisbon,Portugal,2025-09-20,VIP,False
+C00855,Liam,Ferreira,customer00855@example.com,Bristol,United Kingdom,2023-08-15,Loyal,True
+C00856,Isla,Ferreira,customer00856@example.com,Montreal,Canada,2022-06-16,Regular,True
+C00857,Sofia,Rossi,customer00857@example.com,Seattle,United States,2025-12-19,Regular,True
+C00858,Cameron,Martin,customer00858@example.com,Berlin,Germany,2022-03-14,New,True
+C00859,Mia,Johnson,customer00859@example.com,Porto,Portugal,2026-07-10,VIP,True
+C00860,Jordan,Santos,customer00860@example.com,Florence,Italy,2023-10-30,Regular,False
+C00861,Jamie,Miller,customer00861@example.com,Braga,Portugal,2022-11-11,New,False
+C00862,Cameron,Andersson,customer00862@example.com,Bristol,United Kingdom,2023-04-05,New,True
+C00863,Emma,Santos,customer00863@example.com,Seville,Spain,2025-07-10,New,True
+C00864,Jamie,Santos,customer00864@example.com,Marseille,France,2023-07-12,VIP,True
+C00865,Jordan,Brown,customer00865@example.com,Seattle,United States,2024-03-06,Regular,True
+C00866,Mateo,Santos,customer00866@example.com,Seattle,United States,2023-03-14,VIP,True
+C00867,Sofia,Miller,customer00867@example.com,Braga,Portugal,2025-07-27,New,True
+C00868,Isla,Santos,customer00868@example.com,Hamburg,Germany,2023-08-22,New,True
+C00869,Sam,Smith,customer00869@example.com,Marseille,France,2024-04-01,VIP,True
+C00870,Riley,Taylor,customer00870@example.com,Calgary,Canada,2025-11-01,Regular,False
+C00871,Cameron,Santos,customer00871@example.com,Madrid,Spain,2022-01-13,Loyal,False
+C00872,Taylor,Rossi,customer00872@example.com,Milan,Italy,2025-08-27,Loyal,False
+C00873,Cameron,Martin,customer00873@example.com,Austin,United States,2022-10-10,Regular,True
+C00874,Olivia,Silva,customer00874@example.com,Barcelona,Spain,2022-08-30,New,True
+C00875,Sofia,Smith,customer00875@example.com,Seattle,United States,2023-01-21,Regular,True
+C00876,Emma,Rossi,customer00876@example.com,Hamburg,Germany,2025-10-22,Loyal,True
+C00877,Morgan,Andersson,customer00877@example.com,Lyon,France,2022-10-10,Regular,True
+C00878,Mia,Murphy,customer00878@example.com,Lisbon,Portugal,2026-04-30,New,True
+C00879,Jordan,Ferreira,customer00879@example.com,London,United Kingdom,2023-10-14,Loyal,True
+C00880,Jordan,Johnson,customer00880@example.com,Austin,United States,2025-05-10,New,True
+C00881,Jamie,Santos,customer00881@example.com,Manchester,United Kingdom,2022-11-04,Regular,True
+C00882,Sam,Davis,customer00882@example.com,Bristol,United Kingdom,2025-10-19,VIP,True
+C00883,Sam,Brown,customer00883@example.com,Barcelona,Spain,2023-05-17,Loyal,False
+C00884,Alex,Ferreira,customer00884@example.com,Madrid,Spain,2023-03-16,Regular,True
+C00885,Olivia,Davis,customer00885@example.com,Montreal,Canada,2023-11-11,Loyal,False
+C00886,Cameron,Taylor,customer00886@example.com,Lyon,France,2026-05-12,Regular,True
+C00887,Cameron,Ferreira,customer00887@example.com,Valencia,Spain,2023-03-20,VIP,True
+C00888,Casey,Smith,customer00888@example.com,Coimbra,Portugal,2023-07-04,New,False
+C00889,Noah,Silva,customer00889@example.com,Madrid,Spain,2024-04-14,VIP,True
+C00890,Riley,Ferreira,customer00890@example.com,Naples,Italy,2024-01-23,Loyal,True
+C00891,Emma,Martin,customer00891@example.com,London,United Kingdom,2025-05-11,VIP,True
+C00892,Taylor,Patel,customer00892@example.com,Paris,France,2026-08-27,VIP,False
+C00893,Mia,Rossi,customer00893@example.com,Manchester,United Kingdom,2023-03-14,Regular,False
+C00894,Leo,Khan,customer00894@example.com,Marseille,France,2024-03-31,VIP,True
+C00895,Emma,Santos,customer00895@example.com,Nice,France,2026-03-08,VIP,False
+C00896,Taylor,Rossi,customer00896@example.com,Lisbon,Portugal,2022-07-13,Loyal,False
+C00897,Mia,Costa,customer00897@example.com,Austin,United States,2023-08-09,Loyal,True
+C00898,Sofia,Johnson,customer00898@example.com,Nice,France,2023-06-20,New,True
+C00899,Mateo,Garcia,customer00899@example.com,Utrecht,Netherlands,2025-06-07,VIP,True
+C00900,Isla,Chen,customer00900@example.com,Milan,Italy,2023-12-09,Regular,False
+C00901,Riley,Rossi,customer00901@example.com,Calgary,Canada,2025-12-31,New,False
+C00902,Jamie,Taylor,customer00902@example.com,Eindhoven,Netherlands,2023-03-07,VIP,True
+C00903,Mateo,Lee,customer00903@example.com,Rotterdam,Netherlands,2024-10-01,New,False
+C00904,Morgan,Taylor,customer00904@example.com,Seattle,United States,2022-03-07,Loyal,True
+C00905,Morgan,Patel,customer00905@example.com,Vancouver,Canada,2024-09-27,Loyal,True
+C00906,Taylor,Ferreira,customer00906@example.com,Rome,Italy,2025-01-19,VIP,False
+C00907,Lucas,Silva,customer00907@example.com,Amsterdam,Netherlands,2026-02-19,Regular,False
+C00908,Isla,Smith,customer00908@example.com,Lyon,France,2025-06-26,Regular,True
+C00909,Mateo,Miller,customer00909@example.com,Seattle,United States,2025-12-16,VIP,True
+C00910,Jamie,Santos,customer00910@example.com,Hamburg,Germany,2023-06-29,Loyal,True
+C00911,Olivia,Garcia,customer00911@example.com,Rome,Italy,2024-03-05,VIP,True
+C00912,Cameron,Silva,customer00912@example.com,Marseille,France,2023-05-20,New,True
+C00913,Mateo,Wilson,customer00913@example.com,Lisbon,Portugal,2024-07-12,Loyal,True
+C00914,Avery,Chen,customer00914@example.com,Coimbra,Portugal,2023-03-09,Loyal,True
+C00915,Noah,Murphy,customer00915@example.com,Naples,Italy,2025-03-30,Regular,False
+C00916,Lucas,Brown,customer00916@example.com,Lyon,France,2023-03-22,VIP,True
+C00917,Liam,Brown,customer00917@example.com,Utrecht,Netherlands,2023-02-20,Regular,True
+C00918,Alex,Garcia,customer00918@example.com,Paris,France,2023-08-11,Regular,False
+C00919,Liam,Brown,customer00919@example.com,New York,United States,2022-01-29,Regular,True
+C00920,Mia,Ferreira,customer00920@example.com,Naples,Italy,2023-10-07,Regular,False
+C00921,Sofia,Chen,customer00921@example.com,Seattle,United States,2023-05-24,VIP,False
+C00922,Avery,Costa,customer00922@example.com,Eindhoven,Netherlands,2024-06-06,New,False
+C00923,Avery,Andersson,customer00923@example.com,Austin,United States,2023-08-21,VIP,True
+C00924,Isla,Wilson,customer00924@example.com,Toronto,Canada,2022-04-10,New,False
+C00925,Olivia,Johnson,customer00925@example.com,Seattle,United States,2024-07-04,New,True
+C00926,Sofia,Khan,customer00926@example.com,Nice,France,2026-08-05,New,True
+C00927,Leo,Garcia,customer00927@example.com,Vancouver,Canada,2024-01-25,VIP,True
+C00928,Mateo,Taylor,customer00928@example.com,Valencia,Spain,2024-08-13,New,False
+C00929,Mateo,Smith,customer00929@example.com,Eindhoven,Netherlands,2022-02-20,VIP,False
+C00930,Lucas,Taylor,customer00930@example.com,Montreal,Canada,2024-05-13,VIP,False
+C00931,Cameron,Miller,customer00931@example.com,Rotterdam,Netherlands,2024-10-13,New,True
+C00932,Isla,Khan,customer00932@example.com,London,United Kingdom,2024-12-05,VIP,False
+C00933,Isla,Silva,customer00933@example.com,Marseille,France,2024-10-01,New,False
+C00934,Lucas,Garcia,customer00934@example.com,Manchester,United Kingdom,2025-12-03,New,True
+C00935,Sam,Brown,customer00935@example.com,Bristol,United Kingdom,2022-06-18,Loyal,True
+C00936,Alex,Johnson,customer00936@example.com,Manchester,United Kingdom,2024-08-03,Regular,False
+C00937,Olivia,Costa,customer00937@example.com,Austin,United States,2025-06-29,Regular,True
+C00938,Riley,Andersson,customer00938@example.com,New York,United States,2025-01-07,Loyal,True
+C00939,Casey,Ferreira,customer00939@example.com,Barcelona,Spain,2026-03-05,VIP,False
+C00940,Noah,Lee,customer00940@example.com,Naples,Italy,2023-07-31,Regular,True
+C00941,Isla,Wilson,customer00941@example.com,Berlin,Germany,2025-03-21,Loyal,False
+C00942,Jordan,Costa,customer00942@example.com,Seville,Spain,2022-06-09,VIP,False
+C00943,Cameron,Rossi,customer00943@example.com,Chicago,United States,2022-05-22,VIP,True
+C00944,Lucas,Khan,customer00944@example.com,Milan,Italy,2022-12-06,VIP,False
+C00945,Cameron,Patel,customer00945@example.com,Coimbra,Portugal,2022-10-08,Loyal,True
+C00946,Jordan,Johnson,customer00946@example.com,Montreal,Canada,2025-04-18,VIP,True
+C00947,Emma,Khan,customer00947@example.com,Bristol,United Kingdom,2024-10-28,New,True
+C00948,Isla,Murphy,customer00948@example.com,Edinburgh,United Kingdom,2023-05-24,Regular,False
+C00949,Sofia,Santos,customer00949@example.com,Munich,Germany,2024-11-14,Loyal,True
+C00950,Alex,Smith,customer00950@example.com,Toronto,Canada,2022-03-15,New,False
+C00951,Morgan,Andersson,customer00951@example.com,Rome,Italy,2026-08-07,VIP,False
+C00952,Avery,Miller,customer00952@example.com,Utrecht,Netherlands,2026-06-02,Regular,True
+C00953,Alex,Ferreira,customer00953@example.com,Lisbon,Portugal,2023-02-13,New,True
+C00954,Leo,Johnson,customer00954@example.com,Berlin,Germany,2024-04-06,New,True
+C00955,Noah,Taylor,customer00955@example.com,Lyon,France,2025-08-30,New,True
+C00956,Sam,Miller,customer00956@example.com,Nice,France,2024-06-05,New,True
+C00957,Sam,Chen,customer00957@example.com,Austin,United States,2024-12-12,Loyal,False
+C00958,Taylor,Khan,customer00958@example.com,Paris,France,2026-03-07,VIP,True
+C00959,Emma,Silva,customer00959@example.com,Florence,Italy,2023-10-29,Loyal,True
+C00960,Mia,Garcia,customer00960@example.com,Nice,France,2023-10-16,Regular,True
+C00961,Riley,Rossi,customer00961@example.com,Rome,Italy,2022-09-09,Regular,True
+C00962,Liam,Martin,customer00962@example.com,Toronto,Canada,2023-05-04,VIP,False
+C00963,Morgan,Silva,customer00963@example.com,London,United Kingdom,2025-11-02,New,False
+C00964,Mia,Smith,customer00964@example.com,Edinburgh,United Kingdom,2024-04-23,Regular,True
+C00965,Jordan,Murphy,customer00965@example.com,Braga,Portugal,2026-06-09,Regular,True
+C00966,Noah,Taylor,customer00966@example.com,Amsterdam,Netherlands,2022-04-24,VIP,True
+C00967,Liam,Murphy,customer00967@example.com,New York,United States,2023-05-14,Regular,False
+C00968,Noah,Rossi,customer00968@example.com,Lisbon,Portugal,2023-03-23,Loyal,True
+C00969,Cameron,Murphy,customer00969@example.com,Amsterdam,Netherlands,2022-07-27,New,True
+C00970,Mateo,Santos,customer00970@example.com,Amsterdam,Netherlands,2022-12-03,VIP,True
+C00971,Jamie,Costa,customer00971@example.com,London,United Kingdom,2025-11-15,VIP,True
+C00972,Cameron,Murphy,customer00972@example.com,Berlin,Germany,2024-09-13,Loyal,False
+C00973,Taylor,Patel,customer00973@example.com,Chicago,United States,2023-06-06,Regular,True
+C00974,Jamie,Smith,customer00974@example.com,Porto,Portugal,2022-08-24,VIP,False
+C00975,Taylor,Davis,customer00975@example.com,Florence,Italy,2022-12-24,VIP,True
+C00976,Mia,Smith,customer00976@example.com,Toronto,Canada,2026-01-16,Loyal,True
+C00977,Emma,Silva,customer00977@example.com,Coimbra,Portugal,2025-01-15,New,True
+C00978,Sofia,Patel,customer00978@example.com,Munich,Germany,2022-04-28,Regular,True
+C00979,Jordan,Brown,customer00979@example.com,Seville,Spain,2024-05-28,New,True
+C00980,Leo,Silva,customer00980@example.com,Chicago,United States,2025-05-22,Regular,False
+C00981,Riley,Silva,customer00981@example.com,Braga,Portugal,2022-01-03,New,False
+C00982,Leo,Costa,customer00982@example.com,New York,United States,2022-04-23,New,False
+C00983,Lucas,Ferreira,customer00983@example.com,Barcelona,Spain,2022-05-09,New,True
+C00984,Liam,Santos,customer00984@example.com,Cologne,Germany,2022-06-01,Loyal,True
+C00985,Isla,Davis,customer00985@example.com,Barcelona,Spain,2024-07-13,Loyal,True
+C00986,Jordan,Taylor,customer00986@example.com,Munich,Germany,2025-12-22,Loyal,True
+C00987,Morgan,Khan,customer00987@example.com,Barcelona,Spain,2025-07-29,VIP,False
+C00988,Olivia,Davis,customer00988@example.com,Lyon,France,2023-12-26,VIP,True
+C00989,Isla,Silva,customer00989@example.com,Munich,Germany,2022-02-17,New,False
+C00990,Riley,Smith,customer00990@example.com,Naples,Italy,2024-05-01,New,True
+C00991,Alex,Costa,customer00991@example.com,Lisbon,Portugal,2024-08-30,Loyal,True
+C00992,Lucas,Brown,customer00992@example.com,Milan,Italy,2025-11-13,Regular,True
+C00993,Sofia,Patel,customer00993@example.com,Edinburgh,United Kingdom,2022-06-17,Regular,False
+C00994,Leo,Silva,customer00994@example.com,Lyon,France,2026-02-15,VIP,False
+C00995,Cameron,Wilson,customer00995@example.com,Seville,Spain,2025-07-21,New,True
+C00996,Avery,Martin,customer00996@example.com,Toronto,Canada,2023-03-24,New,True
+C00997,Mateo,Andersson,customer00997@example.com,Rotterdam,Netherlands,2023-08-18,VIP,True
+C00998,Sam,Silva,customer00998@example.com,Munich,Germany,2024-06-05,New,True
+C00999,Lucas,Rossi,customer00999@example.com,Lyon,France,2025-03-29,Regular,True
+C01000,Jordan,Wilson,customer01000@example.com,Braga,Portugal,2023-06-04,Regular,True
+C01001,Sam,Santos,customer01001@example.com,Naples,Italy,2022-03-11,New,False
+C01002,Jordan,Davis,customer01002@example.com,Barcelona,Spain,2022-09-12,Regular,True
+C01003,Lucas,Andersson,customer01003@example.com,Lisbon,Portugal,2024-09-03,New,False
+C01004,Mia,Taylor,customer01004@example.com,Hamburg,Germany,2022-08-16,VIP,False
+C01005,Emma,Lee,customer01005@example.com,Berlin,Germany,2022-06-16,Loyal,True
+C01006,Morgan,Lee,customer01006@example.com,Cologne,Germany,2023-02-08,Regular,True
+C01007,Avery,Garcia,customer01007@example.com,Naples,Italy,2022-07-12,VIP,False
+C01008,Liam,Brown,customer01008@example.com,Porto,Portugal,2022-03-22,VIP,False
+C01009,Noah,Wilson,customer01009@example.com,Lyon,France,2023-04-04,VIP,False
+C01010,Olivia,Khan,customer01010@example.com,Munich,Germany,2022-03-18,Loyal,True
+C01011,Jordan,Taylor,customer01011@example.com,Paris,France,2025-12-14,Loyal,False
+C01012,Morgan,Patel,customer01012@example.com,Nice,France,2024-10-03,VIP,True
+C01013,Emma,Lee,customer01013@example.com,Marseille,France,2024-08-12,Regular,True
+C01014,Isla,Davis,customer01014@example.com,Lyon,France,2022-01-19,New,False
+C01015,Sofia,Rossi,customer01015@example.com,Milan,Italy,2026-07-09,VIP,True
+C01016,Sam,Smith,customer01016@example.com,Seattle,United States,2023-03-14,Regular,True
+C01017,Emma,Chen,customer01017@example.com,Munich,Germany,2023-10-27,Regular,True
+C01018,Liam,Silva,customer01018@example.com,Lisbon,Portugal,2024-08-01,VIP,False
+C01019,Jordan,Chen,customer01019@example.com,Calgary,Canada,2025-03-21,VIP,False
+C01020,Mia,Rossi,customer01020@example.com,Barcelona,Spain,2025-07-04,New,False
+C01021,Alex,Chen,customer01021@example.com,Vancouver,Canada,2022-12-12,Regular,True
+C01022,Cameron,Lee,customer01022@example.com,Amsterdam,Netherlands,2023-02-25,New,True
+C01023,Cameron,Costa,customer01023@example.com,Seattle,United States,2026-01-23,New,False
+C01024,Mia,Brown,customer01024@example.com,Seattle,United States,2023-07-15,Regular,False
+C01025,Mia,Smith,customer01025@example.com,Amsterdam,Netherlands,2026-03-25,VIP,True
+C01026,Sofia,Silva,customer01026@example.com,Utrecht,Netherlands,2026-07-15,VIP,True
+C01027,Leo,Davis,customer01027@example.com,Manchester,United Kingdom,2026-04-11,New,True
+C01028,Jordan,Andersson,customer01028@example.com,Utrecht,Netherlands,2024-04-08,New,True
+C01029,Noah,Wilson,customer01029@example.com,Seville,Spain,2026-07-19,New,True
+C01030,Olivia,Costa,customer01030@example.com,Amsterdam,Netherlands,2024-06-15,Regular,False
+C01031,Emma,Lee,customer01031@example.com,Paris,France,2025-07-21,VIP,True
+C01032,Avery,Santos,customer01032@example.com,Hamburg,Germany,2022-07-30,Loyal,False
+C01033,Liam,Khan,customer01033@example.com,Toronto,Canada,2025-11-25,New,False
+C01034,Olivia,Patel,customer01034@example.com,Eindhoven,Netherlands,2022-06-14,New,False
+C01035,Mateo,Davis,customer01035@example.com,Austin,United States,2022-06-30,VIP,False
+C01036,Taylor,Martin,customer01036@example.com,Eindhoven,Netherlands,2022-04-27,New,False
+C01037,Noah,Costa,customer01037@example.com,Valencia,Spain,2023-03-22,New,False
+C01038,Riley,Khan,customer01038@example.com,Madrid,Spain,2025-07-11,Regular,False
+C01039,Casey,Martin,customer01039@example.com,New York,United States,2026-02-03,Loyal,True
+C01040,Mateo,Brown,customer01040@example.com,Naples,Italy,2024-09-23,Loyal,False
+C01041,Mia,Smith,customer01041@example.com,Florence,Italy,2022-11-20,Regular,True
+C01042,Alex,Lee,customer01042@example.com,Valencia,Spain,2026-06-15,VIP,False
+C01043,Emma,Rossi,customer01043@example.com,Eindhoven,Netherlands,2023-12-03,VIP,False
+C01044,Isla,Brown,customer01044@example.com,Bristol,United Kingdom,2024-01-14,Regular,False
+C01045,Avery,Rossi,customer01045@example.com,Bristol,United Kingdom,2024-04-27,Loyal,True
+C01046,Casey,Wilson,customer01046@example.com,Braga,Portugal,2022-09-30,VIP,True
+C01047,Leo,Costa,customer01047@example.com,Marseille,France,2023-07-29,Regular,True
+C01048,Casey,Costa,customer01048@example.com,Lyon,France,2024-03-29,New,True
+C01049,Emma,Taylor,customer01049@example.com,Porto,Portugal,2024-03-30,VIP,True
+C01050,Olivia,Costa,customer01050@example.com,Manchester,United Kingdom,2023-11-19,New,True
+C01051,Olivia,Brown,customer01051@example.com,Utrecht,Netherlands,2023-08-10,VIP,False
+C01052,Riley,Davis,customer01052@example.com,Montreal,Canada,2025-01-22,New,False
+C01053,Noah,Rossi,customer01053@example.com,Porto,Portugal,2023-05-01,VIP,False
+C01054,Casey,Smith,customer01054@example.com,Utrecht,Netherlands,2025-09-05,Loyal,True
+C01055,Cameron,Taylor,customer01055@example.com,Chicago,United States,2022-02-12,VIP,True
+C01056,Morgan,Rossi,customer01056@example.com,Amsterdam,Netherlands,2024-10-27,Regular,True
+C01057,Morgan,Miller,customer01057@example.com,Toronto,Canada,2025-12-06,VIP,False
+C01058,Mia,Wilson,customer01058@example.com,Berlin,Germany,2024-06-15,Loyal,False
+C01059,Leo,Martin,customer01059@example.com,Porto,Portugal,2023-07-17,Loyal,True
+C01060,Alex,Garcia,customer01060@example.com,Cologne,Germany,2022-06-03,New,True
+C01061,Noah,Martin,customer01061@example.com,Calgary,Canada,2022-01-26,Loyal,False
+C01062,Jordan,Wilson,customer01062@example.com,Calgary,Canada,2025-06-01,Regular,True
+C01063,Olivia,Murphy,customer01063@example.com,Florence,Italy,2026-06-22,New,True
+C01064,Olivia,Wilson,customer01064@example.com,Bristol,United Kingdom,2024-10-02,VIP,True
+C01065,Taylor,Martin,customer01065@example.com,Calgary,Canada,2025-11-24,VIP,False
+C01066,Cameron,Costa,customer01066@example.com,Seattle,United States,2026-01-08,VIP,True
+C01067,Isla,Ferreira,customer01067@example.com,Paris,France,2023-03-27,Regular,True
+C01068,Cameron,Rossi,customer01068@example.com,Hamburg,Germany,2023-09-18,New,True
+C01069,Taylor,Smith,customer01069@example.com,Naples,Italy,2023-10-01,Loyal,True
+C01070,Riley,Davis,customer01070@example.com,Naples,Italy,2022-11-25,Regular,False
+C01071,Riley,Murphy,customer01071@example.com,Hamburg,Germany,2023-10-11,VIP,True
+C01072,Cameron,Taylor,customer01072@example.com,Braga,Portugal,2024-05-08,VIP,True
+C01073,Mia,Lee,customer01073@example.com,Toronto,Canada,2023-01-19,New,False
+C01074,Sam,Miller,customer01074@example.com,Nice,France,2023-07-30,New,True
+C01075,Liam,Costa,customer01075@example.com,Edinburgh,United Kingdom,2025-11-22,Regular,False
+C01076,Morgan,Khan,customer01076@example.com,Coimbra,Portugal,2025-08-06,New,True
+C01077,Isla,Rossi,customer01077@example.com,Eindhoven,Netherlands,2026-04-19,Loyal,False
+C01078,Morgan,Wilson,customer01078@example.com,New York,United States,2024-10-31,Loyal,True
+C01079,Isla,Silva,customer01079@example.com,Lyon,France,2022-11-24,Loyal,False
+C01080,Casey,Wilson,customer01080@example.com,Chicago,United States,2022-03-28,New,False
+C01081,Olivia,Chen,customer01081@example.com,Bristol,United Kingdom,2025-01-07,New,True
+C01082,Cameron,Andersson,customer01082@example.com,London,United Kingdom,2024-06-06,Regular,True
+C01083,Morgan,Ferreira,customer01083@example.com,Lyon,France,2025-06-23,Loyal,True
+C01084,Cameron,Khan,customer01084@example.com,Utrecht,Netherlands,2025-10-25,New,True
+C01085,Isla,Wilson,customer01085@example.com,Vancouver,Canada,2024-12-02,New,False
+C01086,Sofia,Miller,customer01086@example.com,Marseille,France,2025-03-07,VIP,False
+C01087,Emma,Costa,customer01087@example.com,Rome,Italy,2025-05-02,Regular,True
+C01088,Sofia,Lee,customer01088@example.com,Lyon,France,2023-04-17,New,False
+C01089,Mia,Garcia,customer01089@example.com,Rome,Italy,2025-01-25,Regular,True
+C01090,Lucas,Wilson,customer01090@example.com,Braga,Portugal,2026-05-13,Loyal,False
+C01091,Mia,Ferreira,customer01091@example.com,Marseille,France,2026-02-05,Regular,True
+C01092,Alex,Johnson,customer01092@example.com,Manchester,United Kingdom,2024-02-26,Regular,True
+C01093,Avery,Miller,customer01093@example.com,Lyon,France,2023-03-09,Regular,True
+C01094,Taylor,Chen,customer01094@example.com,Paris,France,2022-06-14,New,False
+C01095,Lucas,Chen,customer01095@example.com,Lisbon,Portugal,2023-09-05,Regular,True
+C01096,Jordan,Andersson,customer01096@example.com,Madrid,Spain,2022-09-05,VIP,True
+C01097,Sam,Silva,customer01097@example.com,Madrid,Spain,2026-08-19,Loyal,True
+C01098,Morgan,Johnson,customer01098@example.com,Porto,Portugal,2023-01-01,Regular,True
+C01099,Olivia,Smith,customer01099@example.com,Paris,France,2025-10-05,Regular,False
+C01100,Isla,Wilson,customer01100@example.com,Bristol,United Kingdom,2023-09-18,Regular,False
+C01101,Leo,Lee,customer01101@example.com,Toronto,Canada,2024-01-09,New,False
+C01102,Sofia,Martin,customer01102@example.com,Porto,Portugal,2022-09-14,Loyal,False
+C01103,Mateo,Smith,customer01103@example.com,Paris,France,2026-05-30,Regular,False
+C01104,Lucas,Wilson,customer01104@example.com,Vancouver,Canada,2025-11-10,VIP,False
+C01105,Riley,Wilson,customer01105@example.com,Seville,Spain,2024-11-13,VIP,False
+C01106,Sofia,Lee,customer01106@example.com,Cologne,Germany,2024-12-22,New,True
+C01107,Morgan,Patel,customer01107@example.com,Amsterdam,Netherlands,2022-03-01,Regular,True
+C01108,Olivia,Miller,customer01108@example.com,New York,United States,2026-06-17,New,False
+C01109,Lucas,Johnson,customer01109@example.com,Eindhoven,Netherlands,2022-09-01,Loyal,True
+C01110,Leo,Miller,customer01110@example.com,Seattle,United States,2023-10-04,Regular,True
+C01111,Liam,Miller,customer01111@example.com,Calgary,Canada,2023-06-22,Regular,True
+C01112,Lucas,Wilson,customer01112@example.com,Barcelona,Spain,2024-05-12,New,True
+C01113,Morgan,Murphy,customer01113@example.com,Seattle,United States,2025-11-12,New,True
+C01114,Casey,Murphy,customer01114@example.com,Seville,Spain,2023-03-01,New,True
+C01115,Taylor,Wilson,customer01115@example.com,Lyon,France,2022-03-21,Loyal,True
+C01116,Leo,Murphy,customer01116@example.com,Berlin,Germany,2026-07-07,Regular,True
+C01117,Lucas,Khan,customer01117@example.com,Florence,Italy,2026-05-14,VIP,True
+C01118,Lucas,Ferreira,customer01118@example.com,Eindhoven,Netherlands,2023-05-15,VIP,True
+C01119,Sam,Brown,customer01119@example.com,Calgary,Canada,2022-07-05,New,False
+C01120,Sam,Rossi,customer01120@example.com,Seville,Spain,2024-12-30,Regular,True
+C01121,Alex,Johnson,customer01121@example.com,Paris,France,2024-07-21,New,True
+C01122,Alex,Costa,customer01122@example.com,Seattle,United States,2025-03-23,Loyal,True
+C01123,Cameron,Ferreira,customer01123@example.com,Paris,France,2023-03-11,New,True
+C01124,Lucas,Patel,customer01124@example.com,Vancouver,Canada,2024-02-28,Loyal,True
+C01125,Lucas,Andersson,customer01125@example.com,Austin,United States,2024-11-11,Loyal,False
+C01126,Mateo,Smith,customer01126@example.com,Toronto,Canada,2025-02-27,VIP,True
+C01127,Noah,Patel,customer01127@example.com,Valencia,Spain,2025-02-24,VIP,True
+C01128,Mia,Silva,customer01128@example.com,New York,United States,2024-10-23,Regular,True
+C01129,Cameron,Costa,customer01129@example.com,Calgary,Canada,2025-05-19,VIP,False
+C01130,Cameron,Murphy,customer01130@example.com,Nice,France,2022-06-19,New,False
+C01131,Mateo,Davis,customer01131@example.com,Seattle,United States,2023-10-04,VIP,True
+C01132,Riley,Andersson,customer01132@example.com,Toronto,Canada,2022-01-27,VIP,False
+C01133,Lucas,Taylor,customer01133@example.com,Edinburgh,United Kingdom,2024-03-19,Loyal,True
+C01134,Emma,Silva,customer01134@example.com,London,United Kingdom,2025-11-06,New,True
+C01135,Olivia,Wilson,customer01135@example.com,Paris,France,2023-03-21,Loyal,False
+C01136,Morgan,Chen,customer01136@example.com,Florence,Italy,2025-03-30,Loyal,True
+C01137,Olivia,Silva,customer01137@example.com,Milan,Italy,2022-08-23,Regular,True
+C01138,Cameron,Taylor,customer01138@example.com,Berlin,Germany,2026-04-24,New,False
+C01139,Morgan,Santos,customer01139@example.com,Manchester,United Kingdom,2023-08-27,New,True
+C01140,Emma,Silva,customer01140@example.com,Calgary,Canada,2022-05-11,VIP,True
+C01141,Liam,Khan,customer01141@example.com,Toronto,Canada,2024-10-20,VIP,True
+C01142,Emma,Murphy,customer01142@example.com,Coimbra,Portugal,2024-01-27,Loyal,True
+C01143,Lucas,Johnson,customer01143@example.com,Barcelona,Spain,2022-12-07,Loyal,True
+C01144,Sofia,Santos,customer01144@example.com,Chicago,United States,2024-02-06,Loyal,False
+C01145,Liam,Martin,customer01145@example.com,Eindhoven,Netherlands,2024-12-19,New,False
+C01146,Jamie,Miller,customer01146@example.com,Montreal,Canada,2026-02-27,New,True
+C01147,Isla,Murphy,customer01147@example.com,Manchester,United Kingdom,2025-10-23,New,False
+C01148,Isla,Santos,customer01148@example.com,Valencia,Spain,2023-05-18,New,True
+C01149,Lucas,Chen,customer01149@example.com,Vancouver,Canada,2023-09-22,Loyal,False
+C01150,Cameron,Andersson,customer01150@example.com,Valencia,Spain,2023-11-23,VIP,False
+C01151,Emma,Martin,customer01151@example.com,Calgary,Canada,2024-01-12,VIP,False
+C01152,Leo,Andersson,customer01152@example.com,Edinburgh,United Kingdom,2023-12-01,Regular,True
+C01153,Sofia,Costa,customer01153@example.com,Coimbra,Portugal,2025-04-14,Regular,True
+C01154,Sam,Davis,customer01154@example.com,Seattle,United States,2025-07-04,New,True
+C01155,Jamie,Wilson,customer01155@example.com,Calgary,Canada,2024-02-25,Regular,True
+C01156,Casey,Miller,customer01156@example.com,Cologne,Germany,2024-11-10,VIP,False
+C01157,Taylor,Martin,customer01157@example.com,Eindhoven,Netherlands,2022-03-29,Loyal,False
+C01158,Riley,Khan,customer01158@example.com,Manchester,United Kingdom,2023-08-21,VIP,False
+C01159,Morgan,Brown,customer01159@example.com,Munich,Germany,2024-06-16,New,False
+C01160,Cameron,Patel,customer01160@example.com,Cologne,Germany,2024-04-17,VIP,True
+C01161,Jordan,Martin,customer01161@example.com,Milan,Italy,2022-08-18,Loyal,True
+C01162,Alex,Khan,customer01162@example.com,Marseille,France,2024-04-20,Regular,False
+C01163,Lucas,Smith,customer01163@example.com,Lisbon,Portugal,2024-08-06,New,False
+C01164,Leo,Miller,customer01164@example.com,Amsterdam,Netherlands,2025-10-31,VIP,False
+C01165,Taylor,Murphy,customer01165@example.com,Rotterdam,Netherlands,2026-03-26,Regular,True
+C01166,Isla,Andersson,customer01166@example.com,Madrid,Spain,2026-06-20,Loyal,False
+C01167,Taylor,Lee,customer01167@example.com,New York,United States,2026-03-12,Loyal,True
+C01168,Isla,Murphy,customer01168@example.com,Rotterdam,Netherlands,2024-08-29,VIP,True
+C01169,Casey,Johnson,customer01169@example.com,Munich,Germany,2023-08-11,Regular,True
+C01170,Mia,Chen,customer01170@example.com,Bristol,United Kingdom,2023-08-06,New,True
+C01171,Mateo,Wilson,customer01171@example.com,New York,United States,2026-08-16,Loyal,True
+C01172,Liam,Rossi,customer01172@example.com,Vancouver,Canada,2022-05-21,Loyal,False
+C01173,Olivia,Rossi,customer01173@example.com,Marseille,France,2024-07-12,Loyal,True
+C01174,Leo,Silva,customer01174@example.com,Lisbon,Portugal,2024-12-07,Regular,True
+C01175,Mateo,Murphy,customer01175@example.com,Bristol,United Kingdom,2023-02-15,Loyal,True
+C01176,Mateo,Lee,customer01176@example.com,Seville,Spain,2024-02-29,VIP,False
+C01177,Noah,Khan,customer01177@example.com,Braga,Portugal,2023-10-05,New,False
+C01178,Cameron,Martin,customer01178@example.com,Munich,Germany,2022-12-04,VIP,False
+C01179,Liam,Silva,customer01179@example.com,Utrecht,Netherlands,2026-08-14,New,False
+C01180,Lucas,Chen,customer01180@example.com,Austin,United States,2024-09-04,VIP,True
+C01181,Riley,Khan,customer01181@example.com,Madrid,Spain,2025-11-09,Loyal,False
+C01182,Leo,Davis,customer01182@example.com,Florence,Italy,2026-02-07,VIP,False
+C01183,Jordan,Costa,customer01183@example.com,Coimbra,Portugal,2022-01-09,Regular,False
+C01184,Noah,Martin,customer01184@example.com,Braga,Portugal,2025-02-03,Loyal,False
+C01185,Morgan,Costa,customer01185@example.com,Barcelona,Spain,2022-10-29,Regular,False
+C01186,Emma,Patel,customer01186@example.com,Naples,Italy,2023-12-16,Regular,False
+C01187,Riley,Taylor,customer01187@example.com,Bristol,United Kingdom,2022-04-25,Loyal,False
+C01188,Taylor,Chen,customer01188@example.com,Hamburg,Germany,2024-02-09,Regular,True
+C01189,Noah,Taylor,customer01189@example.com,Milan,Italy,2023-11-27,New,True
+C01190,Mateo,Ferreira,customer01190@example.com,Porto,Portugal,2024-08-19,New,True
+C01191,Jamie,Khan,customer01191@example.com,Chicago,United States,2023-06-20,New,True
+C01192,Leo,Chen,customer01192@example.com,Florence,Italy,2025-11-30,Regular,True
+C01193,Olivia,Costa,customer01193@example.com,Madrid,Spain,2024-08-19,New,True
+C01194,Liam,Patel,customer01194@example.com,Calgary,Canada,2023-02-23,New,False
+C01195,Jamie,Martin,customer01195@example.com,Hamburg,Germany,2023-10-27,Loyal,True
+C01196,Noah,Brown,customer01196@example.com,Seattle,United States,2026-03-02,Regular,True
+C01197,Cameron,Martin,customer01197@example.com,Cologne,Germany,2023-10-24,Regular,True
+C01198,Casey,Smith,customer01198@example.com,Florence,Italy,2024-03-05,Loyal,True
+C01199,Leo,Patel,customer01199@example.com,Munich,Germany,2023-04-30,Loyal,True
+C01200,Taylor,Smith,customer01200@example.com,Seattle,United States,2023-11-09,Regular,True

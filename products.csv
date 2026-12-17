@@ -1,0 +1,251 @@
+product_id,product_name,category,subcategory,brand,unit_price,unit_cost,stock_quantity,active
+P0001,Aster Audio Plus 1,Electronics,Audio,Brightline,327.52,186.65,216,True
+P0002,Everwell Kitchenware Everyday 2,Home & Kitchen,Kitchenware,Solstice,62.22,26.23,430,True
+P0003,Everwell Audio Plus 3,Electronics,Audio,Brightline,264.81,189.51,420,True
+P0004,Brightline Skincare Series 4,Beauty,Skincare,Solstice,443.31,222.72,225,True
+P0005,Aster Appliance Essential 5,Home & Kitchen,Appliances,Cedar & Co.,164.21,108.65,46,True
+P0006,Aster Cycling Plus 6,Sports,Cycling,Brightline,393.94,199.32,277,True
+P0007,Everwell Clothing Pro 7,Fashion,Clothing,Everwell,207.45,87.67,223,True
+P0008,Aster Bag Essential 8,Fashion,Bags,Morrow,89.21,49.93,447,True
+P0009,Solstice Skincare Essential 9,Beauty,Skincare,Aster,82.25,40.41,462,False
+P0010,Brightline Makeup Series 10,Beauty,Makeup,Everwell,135.57,80.89,373,True
+P0011,Aster Computer Essential 11,Electronics,Computers,Brightline,68.18,48.72,343,True
+P0012,Aster Smart Home Pro 12,Electronics,Smart Home,UrbanPeak,284.08,162.08,238,True
+P0013,UrbanPeak Bedding Plus 13,Home & Kitchen,Bedding,Aster,272.38,169.26,384,True
+P0014,Brightline Computer Plus 14,Electronics,Computers,Morrow,150.95,95.44,416,True
+P0015,Brightline Cycling Series 15,Sports,Cycling,UrbanPeak,54.73,36.98,403,True
+P0016,Northstar Computer Classic 16,Electronics,Computers,Solstice,331.61,160.9,3,True
+P0017,Brightline Clothing Everyday 17,Fashion,Clothing,UrbanPeak,213.83,112.3,18,True
+P0018,Solstice Appliance Series 18,Home & Kitchen,Appliances,Morrow,289.8,161.74,70,True
+P0019,Cedar & Co. Bedding Plus 19,Home & Kitchen,Bedding,Aster,365.38,184.54,283,True
+P0020,Solstice Personal Care Classic 20,Beauty,Personal Care,Brightline,97.35,75.73,277,True
+P0021,Everwell Appliance Essential 21,Home & Kitchen,Appliances,Everwell,93.97,54.64,497,True
+P0022,Solstice Decor Everyday 22,Home & Kitchen,Decor,Everwell,27.95,17.76,427,True
+P0023,Morrow Team Sport Everyday 23,Sports,Team Sports,Aster,302.89,160.21,253,True
+P0024,Everwell Skincare Series 24,Beauty,Skincare,Aster,218.42,99.91,392,True
+P0025,Aster Clothing Pro 25,Fashion,Clothing,Cedar & Co.,12.67,9.36,386,True
+P0026,Aster Fitne Everyday 26,Sports,Fitness,Cedar & Co.,76.81,42.06,361,True
+P0027,Aster Skincare Series 27,Beauty,Skincare,Brightline,296.78,168.33,83,True
+P0028,Cedar & Co. Bedding Everyday 28,Home & Kitchen,Bedding,Northstar,254.49,152.75,190,True
+P0029,Morrow Makeup Essential 29,Beauty,Makeup,Everwell,75.04,31.85,183,True
+P0030,Brightline Bag Essential 30,Fashion,Bags,Brightline,157.83,66.75,455,True
+P0031,Everwell Skincare Series 31,Beauty,Skincare,Morrow,305.99,173.19,369,True
+P0032,Cedar & Co. Computer Series 32,Electronics,Computers,Morrow,385.01,217.01,136,True
+P0033,Aster Haircare Everyday 33,Beauty,Haircare,Solstice,146.03,76.21,274,True
+P0034,Aster Decor Pro 34,Home & Kitchen,Decor,UrbanPeak,380.18,183.01,88,True
+P0035,Everwell Team Sport Plus 35,Sports,Team Sports,Brightline,292.18,152.04,47,True
+P0036,Northstar Accessorie Everyday 36,Electronics,Accessories,Brightline,132.55,102.13,325,True
+P0037,Northstar Haircare Essential 37,Beauty,Haircare,Northstar,115.92,81.85,339,True
+P0038,Northstar Kitchenware Classic 38,Home & Kitchen,Kitchenware,Everwell,102.41,44.26,51,True
+P0039,Aster Haircare Series 39,Beauty,Haircare,Morrow,165.67,85.86,147,False
+P0040,Morrow Decor Plus 40,Home & Kitchen,Decor,Morrow,253.33,117.82,11,True
+P0041,Everwell Outdoor Essential 41,Sports,Outdoor,Solstice,215.63,118.85,221,True
+P0042,Solstice Accessorie Pro 42,Fashion,Accessories,Northstar,180.21,115.74,469,True
+P0043,Solstice Audio Series 43,Electronics,Audio,UrbanPeak,222.64,126.88,142,True
+P0044,Brightline Computer Plus 44,Electronics,Computers,Morrow,304.12,215.49,10,True
+P0045,Cedar & Co. Appliance Classic 45,Home & Kitchen,Appliances,Morrow,59.92,29.62,59,True
+P0046,Morrow Kitchenware Everyday 46,Home & Kitchen,Kitchenware,Everwell,374.66,175.57,140,True
+P0047,Everwell Audio Plus 47,Electronics,Audio,Cedar & Co.,333.52,220.18,118,True
+P0048,Morrow Team Sport Plus 48,Sports,Team Sports,Solstice,201.78,91.54,18,True
+P0049,Solstice Computer Essential 49,Electronics,Computers,Solstice,184.95,78.84,318,True
+P0050,Aster Accessorie Pro 50,Fashion,Accessories,Morrow,149.85,64.41,145,True
+P0051,Aster Decor Plus 51,Home & Kitchen,Decor,Northstar,25.56,14.6,485,True
+P0052,UrbanPeak Skincare Essential 52,Beauty,Skincare,Northstar,410.92,180.67,497,True
+P0053,Cedar & Co. Personal Care Essential 53,Beauty,Personal Care,Everwell,204.0,126.45,11,True
+P0054,Everwell Kitchenware Series 54,Home & Kitchen,Kitchenware,Brightline,125.24,92.18,386,True
+P0055,Brightline Fitne Everyday 55,Sports,Fitness,Northstar,153.46,65.94,474,True
+P0056,Solstice Skincare Series 56,Beauty,Skincare,UrbanPeak,285.46,200.14,120,True
+P0057,UrbanPeak Shoe Plus 57,Fashion,Shoes,Aster,328.1,145.45,22,True
+P0058,Aster Outdoor Pro 58,Sports,Outdoor,UrbanPeak,443.85,187.47,98,True
+P0059,Morrow Audio Everyday 59,Electronics,Audio,Everwell,48.06,37.96,87,True
+P0060,Aster Computer Plus 60,Electronics,Computers,UrbanPeak,227.88,163.93,115,True
+P0061,UrbanPeak Computer Classic 61,Electronics,Computers,Cedar & Co.,321.98,167.85,208,True
+P0062,Northstar Cycling Series 62,Sports,Cycling,Aster,362.93,172.84,100,True
+P0063,Aster Computer Essential 63,Electronics,Computers,Everwell,76.94,33.21,40,True
+P0064,Aster Haircare Classic 64,Beauty,Haircare,Brightline,240.09,119.31,199,False
+P0065,Aster Shoe Everyday 65,Fashion,Shoes,Morrow,165.65,71.6,250,True
+P0066,Everwell Clothing Series 66,Fashion,Clothing,Solstice,210.73,153.62,12,True
+P0067,Northstar Clothing Classic 67,Fashion,Clothing,Cedar & Co.,242.99,102.91,83,False
+P0068,Morrow Shoe Everyday 68,Fashion,Shoes,Solstice,346.47,193.83,298,True
+P0069,Everwell Skincare Essential 69,Beauty,Skincare,Cedar & Co.,11.29,8.21,144,True
+P0070,UrbanPeak Skincare Everyday 70,Beauty,Skincare,Cedar & Co.,109.58,58.9,415,True
+P0071,Northstar Outdoor Classic 71,Sports,Outdoor,UrbanPeak,405.8,208.79,145,True
+P0072,Brightline Accessorie Series 72,Electronics,Accessories,Brightline,208.99,104.51,206,True
+P0073,Solstice Accessorie Everyday 73,Electronics,Accessories,Cedar & Co.,170.57,111.12,134,True
+P0074,Cedar & Co. Decor Pro 74,Home & Kitchen,Decor,Northstar,269.7,196.71,118,True
+P0075,Solstice Bedding Series 75,Home & Kitchen,Bedding,Brightline,204.62,144.29,96,True
+P0076,Everwell Shoe Pro 76,Fashion,Shoes,Northstar,87.63,37.95,413,True
+P0077,Brightline Outdoor Pro 77,Sports,Outdoor,UrbanPeak,101.56,71.19,228,True
+P0078,Brightline Shoe Essential 78,Fashion,Shoes,Brightline,24.77,17.07,57,True
+P0079,Aster Cycling Essential 79,Sports,Cycling,Aster,291.73,143.51,402,True
+P0080,UrbanPeak Accessorie Essential 80,Fashion,Accessories,Everwell,277.68,123.07,197,True
+P0081,Aster Shoe Essential 81,Fashion,Shoes,Everwell,20.8,14.26,445,True
+P0082,UrbanPeak Personal Care Series 82,Beauty,Personal Care,UrbanPeak,239.96,138.81,118,True
+P0083,Solstice Fitne Everyday 83,Sports,Fitness,Brightline,170.73,92.17,447,True
+P0084,Solstice Clothing Essential 84,Fashion,Clothing,Brightline,37.62,16.26,50,True
+P0085,Everwell Accessorie Series 85,Fashion,Accessories,UrbanPeak,464.66,203.08,120,True
+P0086,Everwell Makeup Series 86,Beauty,Makeup,Aster,373.83,187.96,490,True
+P0087,Solstice Makeup Classic 87,Beauty,Makeup,Solstice,66.73,35.75,161,True
+P0088,Brightline Shoe Pro 88,Fashion,Shoes,Solstice,191.66,113.22,257,True
+P0089,Solstice Bedding Everyday 89,Home & Kitchen,Bedding,Northstar,94.36,66.89,217,True
+P0090,Brightline Bag Pro 90,Fashion,Bags,UrbanPeak,98.5,58.89,239,True
+P0091,Morrow Team Sport Series 91,Sports,Team Sports,Brightline,137.09,81.29,91,True
+P0092,Cedar & Co. Personal Care Series 92,Beauty,Personal Care,Everwell,525.11,227.93,343,True
+P0093,Everwell Bag Plus 93,Fashion,Bags,Aster,152.04,81.49,481,True
+P0094,Cedar & Co. Decor Essential 94,Home & Kitchen,Decor,Northstar,361.05,193.84,425,True
+P0095,Everwell Appliance Pro 95,Home & Kitchen,Appliances,Solstice,150.85,72.0,17,True
+P0096,Solstice Haircare Pro 96,Beauty,Haircare,Solstice,290.38,207.13,101,True
+P0097,Northstar Decor Essential 97,Home & Kitchen,Decor,Solstice,55.12,26.44,290,False
+P0098,Morrow Decor Essential 98,Home & Kitchen,Decor,Brightline,85.71,36.43,42,True
+P0099,Cedar & Co. Smart Home Pro 99,Electronics,Smart Home,UrbanPeak,309.84,144.11,499,False
+P0100,Morrow Team Sport Plus 100,Sports,Team Sports,Morrow,123.04,63.8,398,True
+P0101,Brightline Cycling Series 101,Sports,Cycling,Aster,216.21,149.42,64,True
+P0102,Brightline Personal Care Classic 102,Beauty,Personal Care,Morrow,210.96,113.97,283,True
+P0103,Brightline Accessorie Classic 103,Electronics,Accessories,UrbanPeak,349.79,192.62,118,False
+P0104,Cedar & Co. Clothing Plus 104,Fashion,Clothing,Brightline,44.67,32.26,300,True
+P0105,Brightline Outdoor Essential 105,Sports,Outdoor,Solstice,275.74,159.26,461,True
+P0106,Morrow Cycling Pro 106,Sports,Cycling,Northstar,188.91,82.74,387,True
+P0107,Solstice Appliance Everyday 107,Home & Kitchen,Appliances,Northstar,113.23,67.85,266,True
+P0108,Morrow Personal Care Essential 108,Beauty,Personal Care,UrbanPeak,90.46,38.88,157,True
+P0109,Solstice Accessorie Everyday 109,Fashion,Accessories,Brightline,197.34,94.46,88,False
+P0110,Aster Outdoor Pro 110,Sports,Outdoor,Morrow,338.91,188.15,277,True
+P0111,UrbanPeak Smart Home Series 111,Electronics,Smart Home,Solstice,491.56,236.85,424,True
+P0112,Cedar & Co. Appliance Everyday 112,Home & Kitchen,Appliances,Northstar,405.9,204.73,476,True
+P0113,Everwell Fitne Series 113,Sports,Fitness,Solstice,291.23,142.83,272,True
+P0114,Cedar & Co. Appliance Essential 114,Home & Kitchen,Appliances,Aster,316.01,198.79,6,True
+P0115,Brightline Cycling Pro 115,Sports,Cycling,UrbanPeak,173.12,108.39,258,True
+P0116,Aster Accessorie Pro 116,Fashion,Accessories,Aster,72.14,30.1,460,True
+P0117,Northstar Smart Home Series 117,Electronics,Smart Home,Northstar,157.08,71.0,21,False
+P0118,Everwell Shoe Series 118,Fashion,Shoes,Northstar,321.82,161.1,53,True
+P0119,Brightline Computer Essential 119,Electronics,Computers,Cedar & Co.,276.82,215.7,123,True
+P0120,Morrow Decor Series 120,Home & Kitchen,Decor,Everwell,276.85,187.32,120,False
+P0121,Morrow Haircare Series 121,Beauty,Haircare,Aster,205.21,158.88,2,True
+P0122,Everwell Shoe Plus 122,Fashion,Shoes,Aster,319.24,147.0,2,True
+P0123,Aster Audio Everyday 123,Electronics,Audio,Solstice,269.03,204.46,335,False
+P0124,Everwell Outdoor Everyday 124,Sports,Outdoor,Brightline,382.28,186.22,401,True
+P0125,Everwell Accessorie Everyday 125,Electronics,Accessories,Northstar,19.98,13.48,56,True
+P0126,UrbanPeak Accessorie Essential 126,Fashion,Accessories,UrbanPeak,355.14,179.86,62,True
+P0127,Morrow Smart Home Essential 127,Electronics,Smart Home,Solstice,85.11,40.63,26,True
+P0128,Cedar & Co. Accessorie Pro 128,Fashion,Accessories,Cedar & Co.,407.79,171.54,96,True
+P0129,Morrow Makeup Pro 129,Beauty,Makeup,Solstice,33.02,16.86,2,True
+P0130,UrbanPeak Makeup Plus 130,Beauty,Makeup,Everwell,248.46,171.46,21,True
+P0131,Brightline Accessorie Pro 131,Fashion,Accessories,Solstice,112.46,47.31,296,True
+P0132,Morrow Clothing Classic 132,Fashion,Clothing,Cedar & Co.,294.24,154.19,229,True
+P0133,UrbanPeak Outdoor Classic 133,Sports,Outdoor,UrbanPeak,362.83,227.26,209,True
+P0134,Northstar Bag Everyday 134,Fashion,Bags,Brightline,366.59,157.22,289,True
+P0135,Solstice Computer Pro 135,Electronics,Computers,Brightline,212.56,123.97,457,True
+P0136,Morrow Team Sport Essential 136,Sports,Team Sports,Everwell,55.96,35.65,237,True
+P0137,Solstice Shoe Series 137,Fashion,Shoes,Brightline,205.01,104.99,200,True
+P0138,Morrow Bag Everyday 138,Fashion,Bags,UrbanPeak,150.73,100.47,317,True
+P0139,UrbanPeak Cycling Series 139,Sports,Cycling,Morrow,101.79,78.82,149,True
+P0140,Aster Bag Plus 140,Fashion,Bags,Everwell,109.23,57.24,209,True
+P0141,Everwell Bedding Series 141,Home & Kitchen,Bedding,Cedar & Co.,338.52,169.67,294,True
+P0142,Morrow Decor Classic 142,Home & Kitchen,Decor,Aster,357.17,189.83,326,True
+P0143,Aster Computer Plus 143,Electronics,Computers,UrbanPeak,252.61,151.74,481,True
+P0144,Northstar Bedding Series 144,Home & Kitchen,Bedding,Cedar & Co.,492.3,213.19,256,True
+P0145,Northstar Clothing Everyday 145,Fashion,Clothing,Aster,275.09,126.78,123,True
+P0146,Everwell Appliance Essential 146,Home & Kitchen,Appliances,Aster,166.85,120.62,157,True
+P0147,Morrow Team Sport Classic 147,Sports,Team Sports,Cedar & Co.,266.34,202.71,38,True
+P0148,Morrow Accessorie Essential 148,Electronics,Accessories,Everwell,72.22,44.83,140,True
+P0149,Everwell Team Sport Everyday 149,Sports,Team Sports,Northstar,16.44,7.47,353,True
+P0150,Aster Decor Essential 150,Home & Kitchen,Decor,Brightline,78.12,40.25,429,True
+P0151,Brightline Smart Home Everyday 151,Electronics,Smart Home,Solstice,211.98,90.12,38,True
+P0152,Aster Team Sport Everyday 152,Sports,Team Sports,Solstice,157.94,77.39,498,True
+P0153,Everwell Clothing Plus 153,Fashion,Clothing,Brightline,189.82,95.53,167,True
+P0154,Cedar & Co. Clothing Plus 154,Fashion,Clothing,Cedar & Co.,183.99,127.92,5,True
+P0155,Cedar & Co. Skincare Essential 155,Beauty,Skincare,Solstice,480.77,201.37,479,True
+P0156,Aster Team Sport Essential 156,Sports,Team Sports,Brightline,335.86,237.72,278,True
+P0157,Morrow Bag Essential 157,Fashion,Bags,Brightline,129.71,96.65,418,True
+P0158,Solstice Shoe Essential 158,Fashion,Shoes,Brightline,163.33,114.76,378,True
+P0159,Cedar & Co. Bedding Essential 159,Home & Kitchen,Bedding,Northstar,283.8,218.08,316,True
+P0160,Aster Bedding Pro 160,Home & Kitchen,Bedding,Everwell,230.33,119.69,116,True
+P0161,Solstice Cycling Classic 161,Sports,Cycling,Morrow,36.5,23.85,421,True
+P0162,Northstar Fitne Pro 162,Sports,Fitness,UrbanPeak,317.66,157.2,422,True
+P0163,Northstar Makeup Essential 163,Beauty,Makeup,Brightline,29.6,17.71,372,True
+P0164,Aster Skincare Everyday 164,Beauty,Skincare,Northstar,366.95,203.3,270,True
+P0165,Morrow Appliance Classic 165,Home & Kitchen,Appliances,Cedar & Co.,375.4,205.08,215,True
+P0166,Morrow Personal Care Essential 166,Beauty,Personal Care,Morrow,335.99,204.66,455,True
+P0167,UrbanPeak Accessorie Classic 167,Fashion,Accessories,Everwell,177.39,129.41,10,False
+P0168,Solstice Bedding Series 168,Home & Kitchen,Bedding,Morrow,222.31,152.88,199,True
+P0169,Northstar Accessorie Pro 169,Fashion,Accessories,Everwell,62.93,49.22,304,True
+P0170,UrbanPeak Bag Essential 170,Fashion,Bags,Solstice,148.43,76.58,464,True
+P0171,Morrow Skincare Pro 171,Beauty,Skincare,Northstar,143.29,69.61,263,False
+P0172,Morrow Bedding Series 172,Home & Kitchen,Bedding,Morrow,270.59,150.4,317,True
+P0173,Aster Computer Everyday 173,Electronics,Computers,Cedar & Co.,451.49,217.19,142,True
+P0174,Morrow Accessorie Essential 174,Fashion,Accessories,Northstar,288.08,208.57,482,True
+P0175,Cedar & Co. Haircare Classic 175,Beauty,Haircare,Northstar,203.43,107.86,481,False
+P0176,Everwell Personal Care Plus 176,Beauty,Personal Care,Everwell,373.79,236.36,327,True
+P0177,Cedar & Co. Fitne Pro 177,Sports,Fitness,Aster,298.37,181.0,2,True
+P0178,Solstice Makeup Pro 178,Beauty,Makeup,Morrow,339.88,187.45,62,False
+P0179,Cedar & Co. Appliance Pro 179,Home & Kitchen,Appliances,Brightline,270.06,113.73,121,True
+P0180,Everwell Haircare Classic 180,Beauty,Haircare,Solstice,45.37,24.02,206,True
+P0181,Northstar Bag Classic 181,Fashion,Bags,Aster,488.01,222.23,119,True
+P0182,Cedar & Co. Personal Care Pro 182,Beauty,Personal Care,Morrow,21.31,15.49,18,True
+P0183,Solstice Bag Pro 183,Fashion,Bags,UrbanPeak,368.75,172.33,4,True
+P0184,Solstice Decor Plus 184,Home & Kitchen,Decor,Solstice,252.13,193.01,433,True
+P0185,Morrow Accessorie Series 185,Electronics,Accessories,Solstice,337.25,150.77,222,True
+P0186,Morrow Outdoor Essential 186,Sports,Outdoor,Cedar & Co.,210.38,163.84,2,True
+P0187,Everwell Makeup Pro 187,Beauty,Makeup,Everwell,435.55,215.37,127,True
+P0188,Northstar Personal Care Series 188,Beauty,Personal Care,Cedar & Co.,192.21,86.14,119,True
+P0189,Everwell Outdoor Pro 189,Sports,Outdoor,Aster,244.57,143.32,57,True
+P0190,Everwell Accessorie Classic 190,Fashion,Accessories,Solstice,65.05,48.27,137,True
+P0191,Northstar Accessorie Everyday 191,Fashion,Accessories,Everwell,377.67,173.36,267,True
+P0192,Brightline Bedding Series 192,Home & Kitchen,Bedding,Everwell,141.11,100.27,500,True
+P0193,Everwell Fitne Pro 193,Sports,Fitness,Cedar & Co.,492.27,239.43,368,True
+P0194,Northstar Clothing Classic 194,Fashion,Clothing,Northstar,400.74,220.01,298,True
+P0195,UrbanPeak Bag Pro 195,Fashion,Bags,Cedar & Co.,119.76,90.23,175,True
+P0196,Cedar & Co. Appliance Plus 196,Home & Kitchen,Appliances,Cedar & Co.,219.69,110.97,101,True
+P0197,Brightline Smart Home Pro 197,Electronics,Smart Home,Cedar & Co.,242.86,103.21,482,True
+P0198,Aster Appliance Pro 198,Home & Kitchen,Appliances,Aster,162.33,71.15,376,True
+P0199,Aster Smart Home Series 199,Electronics,Smart Home,Cedar & Co.,185.42,80.78,153,True
+P0200,UrbanPeak Smart Home Everyday 200,Electronics,Smart Home,Aster,287.05,143.42,265,True
+P0201,Morrow Cycling Classic 201,Sports,Cycling,Brightline,98.81,60.96,88,True
+P0202,Everwell Team Sport Plus 202,Sports,Team Sports,Solstice,134.31,70.85,77,True
+P0203,Aster Makeup Series 203,Beauty,Makeup,Aster,331.5,188.98,431,False
+P0204,Aster Smart Home Essential 204,Electronics,Smart Home,Northstar,356.91,163.21,238,False
+P0205,Aster Personal Care Plus 205,Beauty,Personal Care,UrbanPeak,277.77,189.87,85,True
+P0206,Aster Decor Series 206,Home & Kitchen,Decor,Cedar & Co.,371.3,158.09,281,True
+P0207,Aster Audio Pro 207,Electronics,Audio,Northstar,137.1,106.18,469,True
+P0208,Cedar & Co. Makeup Essential 208,Beauty,Makeup,Aster,20.99,13.69,480,True
+P0209,Cedar & Co. Accessorie Plus 209,Fashion,Accessories,Cedar & Co.,205.38,111.41,395,True
+P0210,Aster Makeup Plus 210,Beauty,Makeup,Aster,51.34,30.34,156,True
+P0211,UrbanPeak Cycling Essential 211,Sports,Cycling,Morrow,251.14,168.77,489,True
+P0212,Brightline Computer Series 212,Electronics,Computers,Solstice,128.1,102.32,151,True
+P0213,Everwell Makeup Pro 213,Beauty,Makeup,Northstar,259.81,207.61,55,True
+P0214,Morrow Clothing Classic 214,Fashion,Clothing,Aster,144.24,82.61,254,True
+P0215,UrbanPeak Personal Care Essential 215,Beauty,Personal Care,Brightline,313.78,202.52,114,True
+P0216,UrbanPeak Fitne Everyday 216,Sports,Fitness,Brightline,238.69,117.25,161,True
+P0217,Aster Smart Home Series 217,Electronics,Smart Home,Solstice,190.35,82.05,241,True
+P0218,Northstar Computer Essential 218,Electronics,Computers,Aster,244.66,171.93,24,True
+P0219,Everwell Fitne Plus 219,Sports,Fitness,Cedar & Co.,84.47,36.62,45,True
+P0220,UrbanPeak Team Sport Series 220,Sports,Team Sports,Solstice,15.67,11.38,4,True
+P0221,Solstice Haircare Series 221,Beauty,Haircare,Everwell,116.24,61.03,115,True
+P0222,Aster Team Sport Essential 222,Sports,Team Sports,UrbanPeak,11.42,5.12,295,True
+P0223,Morrow Appliance Plus 223,Home & Kitchen,Appliances,UrbanPeak,90.71,42.41,498,True
+P0224,UrbanPeak Accessorie Essential 224,Electronics,Accessories,Solstice,391.47,220.84,428,True
+P0225,Everwell Shoe Pro 225,Fashion,Shoes,Everwell,393.75,236.38,367,True
+P0226,Northstar Kitchenware Classic 226,Home & Kitchen,Kitchenware,Brightline,373.83,192.61,407,True
+P0227,Everwell Decor Everyday 227,Home & Kitchen,Decor,Brightline,164.29,101.71,412,True
+P0228,Brightline Haircare Classic 228,Beauty,Haircare,Cedar & Co.,109.09,85.77,39,True
+P0229,Aster Skincare Plus 229,Beauty,Skincare,Cedar & Co.,361.54,175.14,151,True
+P0230,Cedar & Co. Makeup Essential 230,Beauty,Makeup,Northstar,413.72,214.04,370,True
+P0231,UrbanPeak Kitchenware Plus 231,Home & Kitchen,Kitchenware,UrbanPeak,77.62,37.92,30,True
+P0232,Aster Computer Essential 232,Electronics,Computers,Cedar & Co.,298.67,238.06,86,True
+P0233,Everwell Fitne Pro 233,Sports,Fitness,Morrow,458.23,238.37,194,True
+P0234,Morrow Clothing Everyday 234,Fashion,Clothing,Brightline,395.3,211.77,63,True
+P0235,Aster Skincare Pro 235,Beauty,Skincare,Northstar,89.57,68.47,224,True
+P0236,Solstice Smart Home Pro 236,Electronics,Smart Home,Everwell,355.22,160.61,297,True
+P0237,Everwell Team Sport Essential 237,Sports,Team Sports,UrbanPeak,219.19,144.59,424,True
+P0238,Everwell Haircare Plus 238,Beauty,Haircare,Aster,279.48,148.14,437,True
+P0239,Solstice Makeup Everyday 239,Beauty,Makeup,Aster,341.71,163.92,382,True
+P0240,Everwell Team Sport Series 240,Sports,Team Sports,Everwell,408.95,236.09,284,True
+P0241,Solstice Haircare Pro 241,Beauty,Haircare,Brightline,15.03,6.94,179,True
+P0242,Morrow Cycling Pro 242,Sports,Cycling,Solstice,59.56,26.2,260,True
+P0243,Solstice Accessorie Classic 243,Electronics,Accessories,Aster,234.72,165.09,180,True
+P0244,Morrow Shoe Essential 244,Fashion,Shoes,Everwell,114.33,51.09,481,False
+P0245,Solstice Audio Essential 245,Electronics,Audio,UrbanPeak,96.8,54.07,440,True
+P0246,UrbanPeak Kitchenware Series 246,Home & Kitchen,Kitchenware,Everwell,172.39,93.46,367,True
+P0247,Solstice Cycling Series 247,Sports,Cycling,Northstar,379.65,176.55,475,True
+P0248,UrbanPeak Bag Essential 248,Fashion,Bags,Brightline,488.02,217.34,285,True
+P0249,Brightline Appliance Essential 249,Home & Kitchen,Appliances,UrbanPeak,40.94,27.57,215,True
+P0250,Everwell Makeup Classic 250,Beauty,Makeup,Brightline,395.84,235.1,372,True
