@@ -44,10 +44,47 @@ group by customer_segment
 
 -- 10. Identify the top 10 customers who generated the highest revenue and calculate their percentage contribution to total revenue
 
+DECLARE @total_revenue DECIMAL(18,2);
+
+SELECT
+    @total_revenue = SUM(order_total)
+FROM orders;
+SELECT @total_revenue AS total_revenue;
+with top_10_customer as (
+select TOP 10 Customer_id, sum(order_total)[Total Revenue] from orders 
+group by Customer_id
+order by sum(order_total) desc
+)
+
+SELECT
+    *,
+    concat(round(([Total Revenue]* 100) /@total_revenue,2),'%' )AS [Contribution in Revenue]
+FROM top_10_customer;
 
 
-select * from orders
-select * from customers
-select * from products
+
+/*
+
+with customer_revenue as (
+select customer_id, sum(order_total) as total_customer_revenue 
+from orders
+group by customer_id
+),
+total_revenue  as (
+SELECT SUM(order_total) AS overall_revenue
+from orders
+)
+SELECT TOP 10
+    c.customer_id,
+    c.total_customer_revenue,
+    ROUND(
+        c.total_customer_revenue * 100.0 /
+        NULLIF(t.overall_revenue, 0),
+        2
+    ) AS revenue_contribution_percentage
+FROM customer_revenue c
+CROSS JOIN total_revenue t
+ORDER BY c.total_customer_revenue DESC;
 
 
+*/
