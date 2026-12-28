@@ -3,7 +3,6 @@
 use ecommerce
 
 
-
 -- 1. Calculate the number of orders placed each month.
 
 select DATENAME(month, Order_date)[Month], COUNT(order_id)[Total Order] 
