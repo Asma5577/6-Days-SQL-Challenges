@@ -102,7 +102,36 @@ having  DATEDIFF(Day,c.signup_date, min(o.order_date)) <30
 
 -- 10. Calculate the monthly cancellation rate and compare it with the previous month.
 
+DECLARE @total_order DECIMAL(18,2);
+
+SELECT
+    @total_order = count(order_id)
+FROM orders;
 
 
-select * from orders
-select * from customers
+With monthly_cancellation_count_table as (
+select 
+Datename(Month,order_date)[Month Name], 
+MONTH(order_date)[Month Number], 
+CAST(count(order_total) AS DECIMAL(18,2))[Monthly Cencelation]
+from orders 
+where order_status = 'Cancelled'
+group by Datename(month, order_date), MONTH(order_date)
+--order by MONTH(order_date) asc
+), cancellation_rate_cte as (
+select *,
+concat(Cast(
+    round(
+        ([Monthly Cencelation]/@total_order)*100,2) as decimal(18,2)
+), '%'
+)[Cancellation Rate]
+from monthly_cancellation_count_table
+)
+select *,
+lag([Cancellation Rate]) over(order by [month number])[Previous Month cancellation Rate]
+from cancellation_rate_cte
+
+
+
+
+
